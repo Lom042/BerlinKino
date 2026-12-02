@@ -69,6 +69,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "20 Jahre Liebe Braucht Keine Ferien (Best Of Cinema)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "2001: Odyssee im Weltraum - 2001: A Space Odyssey": {
     "poster_url": "https://image.tmdb.org/t/p/w185/g16ONGwG7l3R94JFPKCx1orZvYD.jpg",
     "rating": 8.0,
@@ -826,6 +831,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Auf Der Suche Nach Der Weihnachtswerkstatt": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+    "rating": 7.0,
+    "tmdb_id": 1578318
   },
   "Auf der Adamant - Sur l'Adamant: On the Adamant": {
     "poster_url": null,
