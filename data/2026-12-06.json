@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-03T06:24:28",
+  "screenings": [
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "2 Aile Arasinda",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/2-aile-arasinda-f173574256_107_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "rating": null,
+      "tmdb_id": 1301248
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "2 Aile Arasinda",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/2-aile-arasinda-f173574256_5414089_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "rating": null,
+      "tmdb_id": 1301248
+    },
+    {
+      "cinema": "Delphi Filmpalast",
+      "address": "Kantstr. 12a, 10623 Berlin",
+      "film": "Ein Amerikaner in Paris - An American in Paris",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ein-amerikaner-in-paris-f775127_7_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/io1orsA4uyd1n07FotCNvsGmA6z.jpg",
+      "rating": 7.0,
+      "tmdb_id": 2769
+    },
+    {
+      "cinema": "Delphi Filmpalast",
+      "address": "Kantstr. 12a, 10623 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_7_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Wildwood (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "21:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wildwood-2026-f173286825_139115802_OmU.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Club Kid",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/club-kid-f173446629_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1585239
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Objet A",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "18:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/objet-a-f173744484_139115802_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/bmhrVnEVQnxiNntSSNzYegQUerH.jpg",
+      "rating": null,
+      "tmdb_id": 1228841
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Holy Wood Dust - Das Leben der heiligen Bäume",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/holy-wood-dust-das-leben-der-heiligen-baeume-f173421413_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/dpTCtEcQ0LP7op2T2h1DtJPaEXb.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1625362
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Eternity - Florentina Holzinger",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/eternity-florentina-holzinger-f173232991_139115802_OmU.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "The Only Living Pickpocket in New York",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-only-living-pickpocket-in-new-york-f171844484_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rTcZdmReszWMhV6ON7SE5D3gC1c.jpg",
+      "rating": 7.4,
+      "tmdb_id": 1458099
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Behemoth! Stücke eines Lebens",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/behemoth-stuecke-eines-lebens-f173185992_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
+      "rating": 6.4,
+      "tmdb_id": 1452168
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Vaterland (2026)",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/vaterland-2026-f172517063_139115802.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Leica - Ein Jahrhundert in Bildern",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/leica-ein-jahrhundert-in-bildern-f173286988_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/963PUTv8WeLwunMCVi8JXfab8gT.jpg",
+      "rating": null,
+      "tmdb_id": 1689091
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "From Inside Out - Die Architektur von Peter Zumthor",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/from-inside-out-die-architektur-von-peter-zumthor-f173243544_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ca0wQJILxFbgleAdcUrKhc2i5Qh.jpg",
+      "rating": null,
+      "tmdb_id": 1355885
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Primetime (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/primetime-2026-f173063779_139115802_OmU.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Minotaurus (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/minotaurus-2026-f173245851_139115802_OmU.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Naza (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/naza-2026-f173314538_139115802_OmU.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Parallele Leben (2026) - Histoires paralleles",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/parallele-leben-2026-f173421363_139115802_OmU.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_139115802_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Biermann (2026)",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/biermann-2026-f173194728_139115802.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Schöne Seelen",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/schoene-seelen-f172857935_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yuac0zwcOJliKzY0E2g7tsjkBHL.jpg",
+      "rating": null,
+      "tmdb_id": 1677441
+    }
+  ]
+}
