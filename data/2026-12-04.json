@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T06:24:25",
+  "generated_at": "2026-12-04T08:28:23",
   "screenings": [
     {
       "cinema": "Cineplex Alhambra",
@@ -208,6 +208,422 @@
         "20:00"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/ueberraschungsfilm-f23155_139115802_OmU.html"
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Zum Knallerpreis: Der Perfekte Urlaub",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Die Tribute Von Panem – Sunrise On The Reaping",
+      "format_tags": [],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": 7.8,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Asterix Und Das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "14:10",
+        "14:50",
+        "16:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:15",
+        "16:45",
+        "18:30",
+        "20:45",
+        "22:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wie Verhext",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wie Verhext",
+      "format_tags": [],
+      "times": [
+        "14:55",
+        "17:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Meine Frau, Unsere Schwiegertochter Und Ich",
+      "format_tags": [],
+      "times": [
+        "17:20",
+        "19:50"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
+      "rating": 6.8,
+      "tmdb_id": 1400336
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Meine Frau, Unsere Schwiegertochter Und Ich",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
+      "rating": 6.8,
+      "tmdb_id": 1400336
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Papayas Grosse Reise",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t5572aoQmlJTYRZmCr6bC91dHXC.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1534205
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:15"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Behemoth! Stücke Eines Lebens",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "17:00",
+        "20:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
+      "rating": 6.4,
+      "tmdb_id": 1452168
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Lieblingsmenschen - Die Aussergewöhnliche Freundschaft Von Agnes Und Amir",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "16:45",
+        "20:20"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "I Play Rocky",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "19:25",
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/fViZxjUGsR6IQD77FP22PIMfk0R.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1286656
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Other Mommy",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/dDRtLmxorXpXHxTJqxNlMT9rJP9.jpg",
+      "rating": 5.8,
+      "tmdb_id": 1400837
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Other Mommy",
+      "format_tags": [],
+      "times": [
+        "23:05"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/dDRtLmxorXpXHxTJqxNlMT9rJP9.jpg",
+      "rating": 5.8,
+      "tmdb_id": 1400837
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Zeige Alle Filmzeiten",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "18:00"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Der Regenbogenfisch",
+      "format_tags": [],
+      "times": [
+        "15:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gjrX5FooRmMT3BXd3woiO67qp6p.jpg",
+      "rating": null,
+      "tmdb_id": 1625344
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Dj Bobo - Unexpected",
+      "format_tags": [],
+      "times": [
+        "19:00"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Hadoota",
+      "format_tags": [],
+      "times": [
+        "17:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/2OOyL8O8bM0f08p3y9O4uTzfkUf.jpg",
+      "rating": null,
+      "tmdb_id": 1658555
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [],
+      "times": [
+        "17:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Clayface",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kR6wiFCMocHQwmrdW2sNNF8gDNA.jpg",
+      "rating": 7.5,
+      "tmdb_id": 1400940
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Godzilla Minus Zero",
+      "format_tags": [],
+      "times": [
+        "22:30"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/hZviv9gguqHGw4GK8gS5d5bDhA4.jpg",
+      "rating": 9.5,
+      "tmdb_id": 1381071
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Emil Und Die Detektive",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kDchcw2Q9JnAzPsABAfKQUVgEdX.jpg",
+      "rating": null,
+      "tmdb_id": 1426805
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Heimsuchung - Eine Jahrhundertgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/1ENAoVhIdfacsHuoqDM8MwR6D4Z.jpg",
+      "rating": null,
+      "tmdb_id": 1477572
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Maatrubhumi",
+      "format_tags": [],
+      "times": [
+        "22:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/si4RdbdCGZSy39N2EzN8dabszim.jpg",
+      "rating": null,
+      "tmdb_id": 1475768
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Ramayana: Rise Of A Legend",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "21:45"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3fAIVJMxdBCGTfaYjOSbjcm7o0G.jpg",
+      "rating": 7.0,
+      "tmdb_id": 656908
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Violent Night - Eine Tödliche Bescherung",
+      "format_tags": [],
+      "times": [
+        "17:15",
+        "20:10",
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1078446
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Violent Night - Eine Tödliche Bescherung",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "20:10",
+        "22:40"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1078446
     }
   ]
 }
