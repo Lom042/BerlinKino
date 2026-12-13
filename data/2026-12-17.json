@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-13T20:59:37",
+  "screenings": [
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_336.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "00:05"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_336_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "00:05"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_OV.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D",
+        "OV"
+      ],
+      "times": [
+        "00:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_OV_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029.html"
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    }
+  ]
+}
