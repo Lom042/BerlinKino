@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-13T20:59:16",
+  "generated_at": "2026-12-15T00:46:04",
   "screenings": [
     {
       "cinema": "Acud-Kino",
@@ -6428,6 +6428,316 @@
         "20:30"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_192.html"
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Zum Knallerpreis: Der Perfekte Urlaub",
+      "format_tags": [],
+      "times": [
+        "17:00",
+        "20:00",
+        "23:00"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Die Tribute Von Panem – Sunrise On The Reaping",
+      "format_tags": [],
+      "times": [
+        "14:30",
+        "15:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": 7.8,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Asterix Und Das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "17:45"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:00",
+        "16:45",
+        "20:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Dune: Part Three",
+      "format_tags": [],
+      "times": [
+        "19:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1170608
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Der Kater Mit Hut",
+      "format_tags": [],
+      "times": [
+        "14:10",
+        "14:20",
+        "17:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wie Verhext",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wie Verhext",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "17:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Meine Frau, Unsere Schwiegertochter Und Ich",
+      "format_tags": [],
+      "times": [
+        "14:20",
+        "17:20",
+        "20:15"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
+      "rating": 6.8,
+      "tmdb_id": 1400336
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "14:20",
+        "17:00",
+        "20:50"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Behemoth! Stücke Eines Lebens",
+      "format_tags": [],
+      "times": [
+        "20:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
+      "rating": 6.4,
+      "tmdb_id": 1452168
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Lieblingsmenschen - Die Aussergewöhnliche Freundschaft Von Agnes Und Amir",
+      "format_tags": [],
+      "times": [
+        "14:30",
+        "17:20",
+        "20:20",
+        "20:30"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Other Mommy",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/dDRtLmxorXpXHxTJqxNlMT9rJP9.jpg",
+      "rating": 5.8,
+      "tmdb_id": 1400837
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Der Regenbogenfisch",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gjrX5FooRmMT3BXd3woiO67qp6p.jpg",
+      "rating": null,
+      "tmdb_id": 1625344
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Hadoota",
+      "format_tags": [],
+      "times": [
+        "17:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/2OOyL8O8bM0f08p3y9O4uTzfkUf.jpg",
+      "rating": null,
+      "tmdb_id": 1658555
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [],
+      "times": [
+        "17:00",
+        "20:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Emil Und Die Detektive",
+      "format_tags": [],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kDchcw2Q9JnAzPsABAfKQUVgEdX.jpg",
+      "rating": null,
+      "tmdb_id": 1426805
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "14:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Violent Night - Eine Tödliche Bescherung",
+      "format_tags": [],
+      "times": [
+        "20:15"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1078446
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Violent Night - Eine Tödliche Bescherung",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "23:00",
+        "23:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1078446
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wildwood",
+      "format_tags": [],
+      "times": [
+        "14:00",
+        "17:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/oYkGlrvG7QNqrLtss4Q3Bpr1Np6.jpg",
+      "rating": 8.6,
+      "tmdb_id": 791523
     }
   ]
 }

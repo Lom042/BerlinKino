@@ -3167,6 +3167,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Der Kater Mit Hut": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
+    "rating": 7.3,
+    "tmdb_id": 1117898
+  },
   "Der Kater mit Hut": {
     "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
     "rating": 7.3,
@@ -4587,6 +4592,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/mHBOd829YSKLYNeeUziZgdYes0y.jpg",
     "rating": 6.7,
     "tmdb_id": 8467
+  },
+  "Dune: Part Three": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+    "rating": 5.5,
+    "tmdb_id": 1170608
   },
   "Dune: Teil I": {
     "poster_url": null,
