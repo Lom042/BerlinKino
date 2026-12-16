@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-16T01:57:50",
+  "screenings": [
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Wildwood (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wildwood-2026-f173286825_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Naza (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/naza-2026-f173314538_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "The Only Living Pickpocket in New York",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-only-living-pickpocket-in-new-york-f171844484_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rTcZdmReszWMhV6ON7SE5D3gC1c.jpg",
+      "rating": 7.4,
+      "tmdb_id": 1458099
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Regenbogenfisch",
+      "format_tags": [],
+      "times": [
+        "13:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-regenbogenfisch-f173192602_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gjrX5FooRmMT3BXd3woiO67qp6p.jpg",
+      "rating": null,
+      "tmdb_id": 1625344
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Nur geträumt - Juste une illusion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Zwischen den Welten (2026) - Hijamat",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "22:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Mumbo Jumbo (2026)",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/mumbo-jumbo-2026-f173195025_43655195.html"
+    }
+  ]
+}

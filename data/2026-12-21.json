@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-16T01:57:53",
+  "screenings": [
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Unholy Night",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "22:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/unholy-night-f173153252_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ciistWOpV69FicybWfmN36xyIUF.jpg",
+      "rating": 6.3,
+      "tmdb_id": 1629109
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Klara und die Sonne - Klara and the Sun",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/klara-und-die-sonne-f173181081_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "rating": 5.6,
+      "tmdb_id": 858035
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Nur geträumt - Juste une illusion",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Zwischen den Welten (2026) - Hijamat",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "18:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Whalefall",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/whalefall-f173109043_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "rating": 10.0,
+      "tmdb_id": 1255833
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Zusammen ist man weniger getrennt.",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zusammen-ist-man-weniger-getrennt-f173515406_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rZQC7SOMtjMyJtZJoQQKxzXhlmM.jpg",
+      "rating": null,
+      "tmdb_id": 1557399
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "I Love Boosters",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "13:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/i-love-boosters-f173575685_43655195_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+      "rating": 6.3,
+      "tmdb_id": 1227877
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Naza (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:55"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/naza-2026-f173314538_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "The Devils (Director's Cut)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-devils-directors-cut-f173421283_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yW4AM2ykZsTnxFgErawBBppHoex.jpg",
+      "rating": 6.7,
+      "tmdb_id": 1696
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Die Tigerentenbande - Der Film",
+      "format_tags": [],
+      "times": [
+        "13:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tigerentenbande-der-film-f82586275_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/pA5v3A8PbSIhcCHjHBFuOof7U1u.jpg",
+      "rating": null,
+      "tmdb_id": 734812
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Teenage Sex and Death at Camp Miasma",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/teenage-sex-and-death-at-camp-miasma-f172724077_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/bg5hTWIbMeiYgn5BJudWz9HUT3B.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1240889
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Brute 1986 - Der Film",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:05"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/brute-1986-der-film-f173553714_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "The Only Living Pickpocket in New York",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-only-living-pickpocket-in-new-york-f171844484_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rTcZdmReszWMhV6ON7SE5D3gC1c.jpg",
+      "rating": 7.4,
+      "tmdb_id": 1458099
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "From Inside Out - Die Architektur von Peter Zumthor",
+      "format_tags": [
+        "3D",
+        "OmenglU"
+      ],
+      "times": [
+        "11:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/from-inside-out-die-architektur-von-peter-zumthor-f173243544_43655195_OmenglU_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ca0wQJILxFbgleAdcUrKhc2i5Qh.jpg",
+      "rating": null,
+      "tmdb_id": 1355885
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "19:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    }
+  ]
+}

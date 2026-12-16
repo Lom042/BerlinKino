@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T00:45:17",
+  "generated_at": "2026-12-16T01:58:22",
   "screenings": [
     {
       "cinema": "Acud-Kino",
@@ -195,6 +195,51 @@
     {
       "cinema": "b-ware!Ladenkino",
       "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Sacrifice (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/sacrifice-2026-f173194035_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kJi3nvc5RKFGU81YLszLPeiXm0H.jpg",
+      "rating": 3.5,
+      "tmdb_id": 1622289
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "By Any Means",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/by-any-means-f173294993_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aO4O1dqRoXVTschAwLaw1njdTwv.jpg",
+      "rating": 6.5,
+      "tmdb_id": 1380417
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "No Good Men - Kabul Jan",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/no-good-men-f171844706_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/qAcBJ7bC5nTQOdHGr9O26MP3f2.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1241574
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
       "film": "You Can See Everything",
       "format_tags": [
         "OmU"
@@ -206,6 +251,36 @@
       "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
       "rating": 8.9,
       "tmdb_id": 1765072
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:55"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
     },
     {
       "cinema": "b-ware!Ladenkino",
@@ -240,17 +315,14 @@
     {
       "cinema": "b-ware!Ladenkino",
       "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "La Bola Negra",
+      "film": "Brute 1986 - Der Film",
       "format_tags": [
         "OmU"
       ],
       "times": [
-        "16:10"
+        "12:40"
       ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmU.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
-      "rating": 8.1,
-      "tmdb_id": 1422041
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/brute-1986-der-film-f173553714_43655195_OmU.html"
     },
     {
       "cinema": "b-ware!Ladenkino",
@@ -264,75 +336,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w185/k4hJixAytK8V9OvRS3XIKyufsOT.jpg",
       "rating": 0.5,
       "tmdb_id": 1202205
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "Hope (2026) - Hopeu",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "11:00"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/hope-2026-f172823368_43655195_OmU.html"
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "Sacrifice (2026)",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "11:00"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/sacrifice-2026-f173194035_43655195_OmU.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/kJi3nvc5RKFGU81YLszLPeiXm0H.jpg",
-      "rating": 3.5,
-      "tmdb_id": 1622289
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "Brute 1986 - Der Film",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "12:40"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/brute-1986-der-film-f173553714_43655195_OmU.html"
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "By Any Means",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "14:10"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/by-any-means-f173294993_43655195_OmU.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/aO4O1dqRoXVTschAwLaw1njdTwv.jpg",
-      "rating": 6.5,
-      "tmdb_id": 1380417
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "Dog of God",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "13:40"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/dog-of-god-f170847929_43655195_OmU.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/iDC3gejyUdOveUBt079RMdKTMvj.jpg",
-      "rating": 6.7,
-      "tmdb_id": 1282280
     },
     {
       "cinema": "b-ware!Ladenkino",
@@ -352,36 +355,6 @@
     {
       "cinema": "b-ware!Ladenkino",
       "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "No Good Men - Kabul Jan",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "14:40"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/no-good-men-f171844706_43655195_OmU.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/qAcBJ7bC5nTQOdHGr9O26MP3f2.jpg",
-      "rating": 7.3,
-      "tmdb_id": 1241574
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
-      "film": "Der Festländer - The Incomer",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "20:55"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_43655195_OmU.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
-      "rating": 7.2,
-      "tmdb_id": 1554956
-    },
-    {
-      "cinema": "b-ware!Ladenkino",
-      "address": "Gärtnerstr. 19, 10245 Berlin",
       "film": "Kinderwagenkino: Dune: Teil III - Dune: Part Three",
       "format_tags": [
         "OmU"
@@ -390,6 +363,33 @@
         "11:00"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Hope (2026) - Hopeu",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/hope-2026-f172823368_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Dog of God",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dog-of-god-f170847929_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iDC3gejyUdOveUBt079RMdKTMvj.jpg",
+      "rating": 6.7,
+      "tmdb_id": 1282280
     },
     {
       "cinema": "Babylon",
@@ -6133,6 +6133,173 @@
       "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
       "rating": 8.3,
       "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Dune: Part Three",
+      "format_tags": [],
+      "times": [
+        "12:00",
+        "16:00",
+        "16:40"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1170608
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "13:45",
+        "14:15"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1170608
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Wie Verhext",
+      "format_tags": [],
+      "times": [
+        "12:00",
+        "12:30",
+        "13:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Zum Knallerpreis: Der Perfekte Urlaub",
+      "format_tags": [],
+      "times": [
+        "15:50",
+        "16:40",
+        "19:20",
+        "19:40"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Asterix Und Das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "15:15",
+        "17:40"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "12:15",
+        "12:40",
+        "12:45",
+        "13:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Der Kater Mit Hut",
+      "format_tags": [],
+      "times": [
+        "12:30",
+        "14:30"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Meine Frau, Unsere Schwiegertochter Und Ich",
+      "format_tags": [],
+      "times": [
+        "20:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
+      "rating": 6.8,
+      "tmdb_id": 1400336
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Lieblingsmenschen - Die Aussergewöhnliche Freundschaft Von Agnes Und Amir",
+      "format_tags": [],
+      "times": [
+        "17:20"
+      ],
+      "film_url": ""
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "12:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Violent Night - Eine Tödliche Bescherung",
+      "format_tags": [],
+      "times": [
+        "22:45"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1078446
     }
   ]
 }

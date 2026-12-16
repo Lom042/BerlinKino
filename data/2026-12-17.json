@@ -1,7 +1,206 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-15T00:45:19",
+  "generated_at": "2026-12-16T01:57:46",
   "screenings": [
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Drei Kameradinnen (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "12:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/drei-kameradinnen-2026-f173203784_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Zwischen den Welten (2026) - Hijamat",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "22:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Gremlins - Kleine Monster",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "18:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/gremlins-kleine-monster-f1169989_43655195_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rcoBrkVnqJ4Fs3kUHc2Z9ZZuYSc.jpg",
+      "rating": 7.1,
+      "tmdb_id": 927
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Nur geträumt - Juste une illusion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Clayface",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/clayface-f172824284_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kR6wiFCMocHQwmrdW2sNNF8gDNA.jpg",
+      "rating": 7.5,
+      "tmdb_id": 1400940
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "16:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "No Good Men - Kabul Jan",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/no-good-men-f171844706_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/qAcBJ7bC5nTQOdHGr9O26MP3f2.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1241574
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "I Play Rocky",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/i-play-rocky-f173022868_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/fViZxjUGsR6IQD77FP22PIMfk0R.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1286656
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Lügen über meine Mutter",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/luegen-ueber-meine-mutter-f173063010_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/l4RAxjlWLINq5Gs94Um7oN0Jt5S.jpg",
+      "rating": null,
+      "tmdb_id": 1452237
+    },
     {
       "cinema": "Cineplex Spandau",
       "address": "Havelstr. 20, 13597 Berlin",
@@ -34,19 +233,6 @@
       "cinema": "Cineplex Titania Palast",
       "address": "Schloßstr. 5-6, 12163 Berlin",
       "film": "Avengers: Doomsday",
-      "format_tags": [],
-      "times": [
-        "00:01"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
-      "rating": 8.0,
-      "tmdb_id": 1003596
-    },
-    {
-      "cinema": "Cineplex Titania Palast",
-      "address": "Schloßstr. 5-6, 12163 Berlin",
-      "film": "Avengers: Doomsday",
       "format_tags": [
         "OV"
       ],
@@ -59,38 +245,14 @@
       "tmdb_id": 1003596
     },
     {
-      "cinema": "UCI East Side Gallery",
-      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
-      "film": "Vision: Avengers: Doomsday",
-      "format_tags": [
-        "OV"
-      ],
-      "times": [
-        "00:01"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_OV.html"
-    },
-    {
-      "cinema": "UCI East Side Gallery",
-      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
-      "film": "Vision: Avengers: Doomsday",
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Avengers: Doomsday",
       "format_tags": [],
       "times": [
         "00:01"
       ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361.html"
-    },
-    {
-      "cinema": "UCI East Side Gallery",
-      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
-      "film": "Avengers: Doomsday",
-      "format_tags": [
-        "3D"
-      ],
-      "times": [
-        "00:01"
-      ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_3D.html",
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222.html",
       "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
       "rating": 8.0,
       "tmdb_id": 1003596
@@ -112,14 +274,56 @@
       "tmdb_id": 1003596
     },
     {
-      "cinema": "UCI Kinowelt am Eastgate",
-      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
       "film": "Vision: Avengers: Doomsday",
       "format_tags": [],
       "times": [
         "00:01"
       ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029.html"
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_OV.html"
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "00:01"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
     },
     {
       "cinema": "UCI Kinowelt am Eastgate",
@@ -139,17 +343,12 @@
     {
       "cinema": "UCI Kinowelt am Eastgate",
       "address": "Märkische Allee 176-178, 12679 Berlin",
-      "film": "Avengers: Doomsday",
-      "format_tags": [
-        "OV"
-      ],
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
       "times": [
         "00:01"
       ],
-      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029_OV.html",
-      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
-      "rating": 8.0,
-      "tmdb_id": 1003596
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029.html"
     }
   ]
 }
