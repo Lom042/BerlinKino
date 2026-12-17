@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-17T12:29:51",
+  "screenings": [
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Papayas große Reise",
+      "format_tags": [],
+      "times": [
+        "13:35"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/papayas-grosse-reise-f171846219_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t5572aoQmlJTYRZmCr6bC91dHXC.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1534205
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Kinderwagenkino: You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "14:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Barrio Triste",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/barrio-triste-f172924711_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/w2zymRakHhwKUnRCLPKrBiL8inL.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1310573
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "The Devils (Director's Cut)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "22:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-devils-directors-cut-f173421283_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yW4AM2ykZsTnxFgErawBBppHoex.jpg",
+      "rating": 6.7,
+      "tmdb_id": 1696
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Naza (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/naza-2026-f173314538_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Godzilla Minus Zero",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/godzilla-minus-zero-f173292629_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/hZviv9gguqHGw4GK8gS5d5bDhA4.jpg",
+      "rating": 9.5,
+      "tmdb_id": 1381071
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "19:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Hope (2026) - Hopeu",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/hope-2026-f172823368_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Nur geträumt - Juste une illusion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Zwischen den Welten (2026) - Hijamat",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_43655195_OmenglU.html"
+    }
+  ]
+}
