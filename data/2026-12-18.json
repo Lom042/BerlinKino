@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T12:06:31",
+  "generated_at": "2026-12-18T18:41:35",
   "screenings": [
     {
       "cinema": "Acud-Kino",
@@ -6247,8 +6247,7 @@
       "film": "Meine Frau, unsere Schwiegertochter und ich",
       "format_tags": [],
       "times": [
-        "17:10",
-        "19:45"
+        "17:10"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/meine-frau-unsere-schwiegertochter-und-ich-f172339802_194.html",
       "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
@@ -6286,8 +6285,7 @@
       "film": "Dune: Teil III",
       "format_tags": [],
       "times": [
-        "12:40",
-        "13:45"
+        "12:40"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_192.html"
     },
@@ -6314,10 +6312,7 @@
       "film": "Avengers: Doomsday",
       "format_tags": [],
       "times": [
-        "13:15",
-        "16:10",
-        "22:30",
-        "22:50"
+        "13:15"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_50.html",
       "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
@@ -6332,8 +6327,7 @@
         "OV"
       ],
       "times": [
-        "19:30",
-        "22:20"
+        "19:30"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_193_OV.html"
     },
@@ -6356,8 +6350,7 @@
       "film": "Die Tribute von Panem: Sunrise on the Reaping",
       "format_tags": [],
       "times": [
-        "16:05",
-        "20:20"
+        "16:05"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_50.html",
       "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
@@ -6433,45 +6426,12 @@
       "cinema": "CinemaxX Berlin",
       "address": "Potsdamer Straße 5, 10785 Berlin",
       "film": "Avengers: Doomsday",
-      "format_tags": [
-        "OV"
-      ],
-      "times": [
-        "13:00",
-        "15:30",
-        "15:40",
-        "21:15",
-        "22:00",
-        "22:10",
-        "22:40"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
-      "rating": 8.0,
-      "tmdb_id": 1003596
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Avengers: Doomsday",
       "format_tags": [],
       "times": [
-        "13:30",
-        "14:00",
-        "15:10",
-        "15:15",
-        "15:45",
-        "16:40",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:15",
-        "19:00",
-        "19:10",
-        "19:20",
         "19:30",
         "20:20",
         "20:45",
+        "22:00",
         "22:20",
         "22:50"
       ],
@@ -6483,12 +6443,30 @@
     {
       "cinema": "CinemaxX Berlin",
       "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "21:15",
+        "22:10",
+        "22:40"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
       "film": "Dune: Part Three",
       "format_tags": [],
       "times": [
-        "13:15",
-        "13:40",
-        "15:50"
+        "19:35",
+        "20:30",
+        "20:50",
+        "22:30"
       ],
       "film_url": "",
       "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
@@ -6503,105 +6481,27 @@
         "OV"
       ],
       "times": [
-        "15:20"
+        "23:00"
       ],
       "film_url": "",
       "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
       "rating": 5.5,
       "tmdb_id": 1170608
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Die Tribute Von Panem – Sunrise On The Reaping",
-      "format_tags": [],
-      "times": [
-        "15:50",
-        "19:20"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
-      "rating": 7.8,
-      "tmdb_id": 1300968
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Die Tribute Von Panem – Sunrise On The Reaping",
-      "format_tags": [
-        "OV"
-      ],
-      "times": [
-        "13:35"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
-      "rating": 7.8,
-      "tmdb_id": 1300968
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Der Kater Mit Hut",
-      "format_tags": [],
-      "times": [
-        "15:15",
-        "16:40"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
-      "rating": 7.3,
-      "tmdb_id": 1117898
     },
     {
       "cinema": "CinemaxX Berlin",
       "address": "Potsdamer Straße 5, 10785 Berlin",
       "film": "You Can See Everything",
-      "format_tags": [
-        "OmU"
-      ],
+      "format_tags": [],
       "times": [
-        "20:20"
+        "19:30",
+        "20:20",
+        "23:00"
       ],
       "film_url": "",
       "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
       "rating": 8.9,
       "tmdb_id": 1765072
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Asterix Und Das Königreich Nubien",
-      "format_tags": [],
-      "times": [
-        "14:25"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
-      "rating": 4.8,
-      "tmdb_id": 1084728
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Lieblingsmenschen - Die Aussergewöhnliche Freundschaft Von Agnes Und Amir",
-      "format_tags": [],
-      "times": [
-        "14:00"
-      ],
-      "film_url": ""
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Zeige Alle Filmzeiten",
-      "format_tags": [],
-      "times": [
-        "19:00",
-        "19:30",
-        "23:00"
-      ],
-      "film_url": ""
     }
   ]
 }
