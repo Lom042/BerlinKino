@@ -74,6 +74,11 @@
     "rating": null,
     "tmdb_id": 1301248
   },
+  "2 Aile Arasinda - Between 2 Families": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+    "rating": 6.8,
+    "tmdb_id": 1301248
+  },
   "2 Quadratmeter - Wo ist dein Platz für die Ewigkeit?": {
     "poster_url": null,
     "rating": null,
@@ -134,6 +139,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "35mm: Matinee: Das fliegende Klassenzimmer (2023)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "35mm: Nicht fummeln, Liebling": {
     "poster_url": null,
     "rating": null,
@@ -189,7 +199,17 @@
     "rating": null,
     "tmdb_id": null
   },
+  "70mm: Dune: Teil III": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "70mm: Dune: Teil III - Dune: Part Three": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "70mm: Gremlins - Kleine Monster": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -518,6 +538,11 @@
     "rating": null,
     "tmdb_id": 1142218
   },
+  "Alles in Bewegung - Kurzfilmprogramm (2026)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Alles steht Kopf": {
     "poster_url": "https://image.tmdb.org/t/p/w185/3VIIECdikqFTMCkcZey8gt1xegx.jpg",
     "rating": 7.9,
@@ -536,6 +561,11 @@
   "AlpenFilmFestival": {
     "poster_url": "https://image.tmdb.org/t/p/w185/s76cJCtQM3f6pBVjiWy9PF2uAdx.jpg",
     "rating": null
+  },
+  "Als Hitler das rosa Kaninchen stahl": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/yhVbQjRLTQG0CtL5DvXMyxJzTJo.jpg",
+    "rating": 7.0,
+    "tmdb_id": 581518
   },
   "Als wir träumten": {
     "poster_url": "https://image.tmdb.org/t/p/w185/t5fiqFaoqTh4fS86Rgw7ieTBWk3.jpg",
@@ -672,6 +702,16 @@
     "rating": 7.1,
     "tmdb_id": 635
   },
+  "Angry Birds 3: Der Film": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+    "rating": null,
+    "tmdb_id": 1300926
+  },
+  "Angry Birds 3: Der Film - The Angry Birds Movie III": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+    "rating": null,
+    "tmdb_id": 1300926
+  },
   "Animal/Humano": {
     "poster_url": "https://image.tmdb.org/t/p/w185/y4HEy7N29TKwv7wm5vgbMa85bHb.jpg",
     "rating": 2.0,
@@ -692,6 +732,16 @@
     "rating": 3.7,
     "tmdb_id": 88623
   },
+  "April X": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/8ESrQhJW1q3a96CkQ4TZjCIo91r.jpg",
+    "rating": 5.9,
+    "tmdb_id": 1403676
+  },
+  "Aquarius": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/tEHOKQVW7Hw7T68uvJEUiJy13CR.jpg",
+    "rating": 7.4,
+    "tmdb_id": 377273
+  },
   "Aqui nao entra luz": {
     "poster_url": "https://image.tmdb.org/t/p/w185/nDGWHfVkjRCFNZe67mF3OiGfj3F.jpg",
     "rating": null,
@@ -711,6 +761,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/jNhRjc1Q9l6tFo5aHdl8UZJPdKy.jpg",
     "rating": 7.1,
     "tmdb_id": 11044
+  },
+  "Armee im Schatten - L'armee des ombres": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/rtZQCFsWVPt4i9BjBxVSCqB2ynf.jpg",
+    "rating": 7.9,
+    "tmdb_id": 15383
   },
   "Arnie & Barney - Retten Das Wasser": {
     "poster_url": "https://image.tmdb.org/t/p/w185/9VTKxQqeUv7HAFrl1kPtPb0G8RZ.jpg",
@@ -1752,6 +1807,11 @@
     "rating": 7.6,
     "tmdb_id": 1517161
   },
+  "Broken English (2026)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Broker: Familie gesucht - Beurokeo": {
     "poster_url": "https://image.tmdb.org/t/p/w185/1fV5Mafys82KNGMr0IoTFPqmgur.jpg",
     "rating": 7.2,
@@ -2037,6 +2097,11 @@
     "rating": 4.5,
     "tmdb_id": 263999
   },
+  "Charlie staubt Millionen ab - The Italian Job": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/7aHOoLw2jmWAqMjYXXhj7Za5Xvd.jpg",
+    "rating": 6.9,
+    "tmdb_id": 10536
+  },
   "Chasing Hope - Der andere Blick": {
     "poster_url": "https://image.tmdb.org/t/p/w185/hQPcjrGEpISSmLtMvNv8pMkPUVw.jpg",
     "rating": null,
@@ -2201,6 +2266,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "CinemAperitivo: Paisa (OmU); m. Gespräch": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "CinemAperitivo: Quir (2026) (OmU); m. Gespräch": {
     "poster_url": null,
     "rating": null,
@@ -2346,6 +2416,16 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Comrades, Almost a Love Story": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/iBfUOc07DlOyCl30y8NxVVi17Mk.jpg",
+    "rating": 7.8,
+    "tmdb_id": 37185
+  },
+  "Concrete Land": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/s2QF3MmKGxMBU0Y0d5lW0aiKVXM.jpg",
+    "rating": null,
+    "tmdb_id": 1628899
+  },
   "Congo Boy": {
     "poster_url": "https://image.tmdb.org/t/p/w185/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg",
     "rating": null,
@@ -2464,6 +2544,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Creepy Crypt: Jessy: Die Treppe in den Tod: Stille Nacht, tödliche Nacht - Black Christmas (1974)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Creepy Crypt: Pinocchio: Unstrung": {
     "poster_url": null,
     "rating": null,
@@ -2567,6 +2652,11 @@
     "poster_url": null,
     "rating": 9.8,
     "tmdb_id": 647084
+  },
+  "DEFA-Stiftung: Achtung, fertig, Abflug!": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "DJ Ahmet": {
     "poster_url": "https://image.tmdb.org/t/p/w185/wtH9kwRzeykfvHwZyFmdRaIRk7c.jpg",
@@ -2743,6 +2833,16 @@
     "rating": 6.9,
     "tmdb_id": 55835
   },
+  "Das Kaninchen bin ich": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/kQxmnnpaQr2yrrsD3LArMzbLTYJ.jpg",
+    "rating": 6.7,
+    "tmdb_id": 77691
+  },
+  "Das Krokodil und sein Nilpferd": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/mFWxzRGcvwyP0PNUNLi9CbQm7je.jpg",
+    "rating": 6.8,
+    "tmdb_id": 9031
+  },
   "Das Königreich der Katzen - Neko no ongaeshi: The Cat Returns": {
     "poster_url": "https://image.tmdb.org/t/p/w185/h1BNOvhYAsgwN3bzWHZVdQo13B9.jpg",
     "rating": 7.1,
@@ -2752,6 +2852,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/ghdrI7Q5TbbtLjIOEspjLB4xcE4.jpg",
     "rating": 8.0,
     "tmdb_id": 582
+  },
+  "Das Lustschloss im Spessart": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/uK3DZp3L8Tm5lygzkJJ3AB5och9.jpg",
+    "rating": 4.3,
+    "tmdb_id": 195605
   },
   "Das Omen - The Omen": {
     "poster_url": "https://image.tmdb.org/t/p/w185/zOq6s590CQWrhpIvrVSjf8QHF89.jpg",
@@ -2862,6 +2967,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/zWUOKqaL3CGXk1Vax088V4hJWQy.jpg",
     "rating": 5.8,
     "tmdb_id": 175360
+  },
+  "Das kalte Herz (1950)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Das kleine Gespenst (2013)": {
     "poster_url": null,
@@ -3162,6 +3272,11 @@
     "rating": 7.8,
     "tmdb_id": 144
   },
+  "Der Ja-Sager - Yes Man": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/yon2VUCHlh8zubhbDyt7lemDsEF.jpg",
+    "rating": 6.7,
+    "tmdb_id": 10201
+  },
   "Der Jazzsänger - The Jazz Singer (1927)": {
     "poster_url": null,
     "rating": null,
@@ -3206,6 +3321,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/iCAc0Eyxa1Gd3DqsoxfD3Pvl0re.jpg",
     "rating": 7.0,
     "tmdb_id": 224
+  },
+  "Der Mann, der König sein wollte - The Man Who Would Be King": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/zULFAweJyd1it90uotoQoxZnMyZ.jpg",
+    "rating": 7.5,
+    "tmdb_id": 983
   },
   "Der Mann, der vom Himmel fiel (1975) - The Man Who Fell to Earth": {
     "poster_url": null,
@@ -3307,6 +3427,11 @@
     "rating": 6.2,
     "tmdb_id": 4266
   },
+  "Der Samurai": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/6JdREScYE1yLymr6sr1zICOX0BH.jpg",
+    "rating": 7.7,
+    "tmdb_id": 313297
+  },
   "Der Schlachter (1970) - Le boucher": {
     "poster_url": null,
     "rating": null,
@@ -3386,10 +3511,20 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Der Verführer läßt schön grüßen - Alfie": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/yN1sl9IfDzrECg2CV9QQjLLDdkx.jpg",
+    "rating": 6.5,
+    "tmdb_id": 15598
+  },
   "Der Wald vor lauter Bäumen": {
     "poster_url": "https://image.tmdb.org/t/p/w185/xgRfPfEbQ8JS7wFX0cg3ZNVghCo.jpg",
     "rating": 6.6,
     "tmdb_id": 6443
+  },
+  "Der Weihnachtsmann heißt Willi": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/nTxtW6zGgR643OeusTJiW2s4iuJ.jpg",
+    "rating": 6.0,
+    "tmdb_id": 243104
   },
   "Der Wunderweltenbaum": {
     "poster_url": "https://image.tmdb.org/t/p/w185/3aB1LnHpNMLwZu8zcgyqsHeUUdM.jpg",
@@ -3462,6 +3597,11 @@
     "tmdb_id": null
   },
   "Der alte deutsche Film: Fünf von der Jazzband": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Der alte deutsche Film: Gewitterflug zu Claudia": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -3854,6 +3994,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Die Insel der Dämonen": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/53tGfuHQJgEnSVEEBq2frU3O3h5.jpg",
+    "rating": 4.0,
+    "tmdb_id": 386053
+  },
   "Die Ironie des Lebens": {
     "poster_url": "https://image.tmdb.org/t/p/w185/hdwFE7AGfgVv0qFbjpqHPwKmNa1.jpg",
     "rating": 5.9,
@@ -3865,6 +4010,11 @@
     "tmdb_id": null
   },
   "Die Konferenz der Tiere (1969)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Die Kuckkucks": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -3944,6 +4094,11 @@
     "rating": 5.2,
     "tmdb_id": 1020905
   },
+  "Die Muppets-Weihnachtsgeschichte": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/7dcMDkenpMV0FM4jOOoKNfftpHg.jpg",
+    "rating": 7.5,
+    "tmdb_id": 10437
+  },
   "Die Mutter der Könige - Matka Królów": {
     "poster_url": null,
     "rating": null,
@@ -3983,6 +4138,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Die Nacht des Marders": {
+    "poster_url": null,
+    "rating": 10.0,
+    "tmdb_id": 366807
   },
   "Die Nachtigall oder Der grausame Sohn": {
     "poster_url": null,
@@ -4055,6 +4215,11 @@
     "tmdb_id": 989246
   },
   "Die Schule der magischen Tiere (2021)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Die Schule der magischen Tiere II": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -4758,6 +4923,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Ein Weihnachtsfest für Teddy": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/tcS6O9uOte95Diu5QbkJIDZHXjo.jpg",
+    "rating": 7.0,
+    "tmdb_id": 1020969
+  },
   "Ein abgebrochenes Gespräch - Eduard Goldstücker; m. Vorfilm u. Gespräch": {
     "poster_url": null,
     "rating": null,
@@ -5007,10 +5177,20 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Es ist ein Elch entsprungen": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/3fXmQh34Y5QP6R09UqWpbB9oiRp.jpg",
+    "rating": 5.7,
+    "tmdb_id": 84379
+  },
   "Es war - Flesh and the Devil (OmU); m. Live-Musikbegleitung": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Eselshaut - Peau d'ane": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/1tm81w3Lulx3e4XSrSR4tvKOssl.jpg",
+    "rating": 7.2,
+    "tmdb_id": 5590
   },
   "Essay Films - Craving for Narratives": {
     "poster_url": null,
@@ -5432,6 +5612,11 @@
     "tmdb_id": null
   },
   "Female Shorts": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Femme Beats": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -6219,6 +6404,11 @@
     "rating": null,
     "tmdb_id": 1439894
   },
+  "Get Carter - Jack rechnet ab": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/17NOnmYaTQSYRAeWcTUGomJEMlq.jpg",
+    "rating": 6.9,
+    "tmdb_id": 1485
+  },
   "Geuk jang jeon - Tale of Cinema": {
     "poster_url": "https://image.tmdb.org/t/p/w185/mHOb6qflJnUc6cMQjhKFiEihfpN.jpg",
     "rating": 6.8,
@@ -6437,6 +6627,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Grün ist die Heide": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/7PmpzkANyrDDwku3DbUWsJWPRlF.jpg",
+    "rating": 6.9,
+    "tmdb_id": 212726
   },
   "Gundermann (2018)": {
     "poster_url": null,
@@ -7057,6 +7252,11 @@
     "rating": null,
     "tmdb_id": 1455247
   },
+  "I miss you. Perspectives on absence, loss and memories - Kurzfilmprogramm (DFmenglU)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "I'M Game": {
     "poster_url": "https://image.tmdb.org/t/p/w185/pHek88ShMFFkueZ6GsrfsN0sc2L.jpg",
     "rating": null,
@@ -7066,6 +7266,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/fpukbhqnZFR7IDi9k5pk9j7gzaH.jpg",
     "rating": null,
     "tmdb_id": 1441105
+  },
+  "I'll Be Gone In June (OmenglU); m. Gespräch": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "I'm Game": {
     "poster_url": "https://image.tmdb.org/t/p/w185/pHek88ShMFFkueZ6GsrfsN0sc2L.jpg",
@@ -7230,6 +7435,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/g7qWPBZNxDHEn83klTatJTkH5a5.jpg",
     "rating": null,
     "tmdb_id": 1745964
+  },
+  "In Liebe, Eure Hilde": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/rYmU7B2FtPlm7NrrBIlrgClZA4R.jpg",
+    "rating": 6.9,
+    "tmdb_id": 1070319
   },
   "In Zeiten des abnehmenden Lichts": {
     "poster_url": "https://image.tmdb.org/t/p/w185/1h6ZpUaGW5ZgMV3SIIZhjQIk3hY.jpg",
@@ -7400,6 +7610,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Ipcress - streng geheim - The Ipcress File": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/71rpXDI1BomOWbR62yQexoN8DWU.jpg",
+    "rating": 6.8,
+    "tmdb_id": 15247
+  },
   "Irene Schweizer": {
     "poster_url": "https://image.tmdb.org/t/p/w185/c3C1QXAFRsaKRQiY0c2tWuM9pC2.jpg",
     "rating": null,
@@ -7429,6 +7644,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/3P6vW1IjKukrNKCh1DEjm4r2BFc.jpg",
     "rating": 8.2,
     "tmdb_id": 1081049
+  },
+  "Ist das Leben nicht schön?": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/xaApRFL0jvzNCQiy9F40Qb9w4YI.jpg",
+    "rating": 8.3,
+    "tmdb_id": 1585
   },
   "Ist das Leben nicht schön? - It's a Wonderful Life": {
     "poster_url": "https://image.tmdb.org/t/p/w185/xaApRFL0jvzNCQiy9F40Qb9w4YI.jpg",
@@ -7508,6 +7728,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/bk2r12DsNGJyA5vMxTdJf0Plpmy.jpg",
     "rating": null,
     "tmdb_id": 1489938
+  },
+  "Jakob der Lügner (1975)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Jamon Jamon": {
     "poster_url": "https://image.tmdb.org/t/p/w185/8SDnqxX2XMOEQMZhBAGMx3kPc8u.jpg",
@@ -7640,6 +7865,11 @@
     "tmdb_id": 1032368
   },
   "Juliet and the King": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Jumanji: Open World (2026)": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -7839,6 +8069,16 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Kevin: Allein in New York": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/y9smOLUhE5JOBjbmnESm6orPrf5.jpg",
+    "rating": 6.8,
+    "tmdb_id": 772
+  },
+  "Kevin: Allein in New York - Home Alone 2: Lost in New York": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/y9smOLUhE5JOBjbmnESm6orPrf5.jpg",
+    "rating": 6.8,
+    "tmdb_id": 772
+  },
   "Kevin: Allein zu Haus": {
     "poster_url": "https://image.tmdb.org/t/p/w185/8PuMnVXP1l0mDh5b7CeHESodMjT.jpg",
     "rating": 7.5,
@@ -7955,6 +8195,11 @@
     "tmdb_id": null
   },
   "Kinderwagenkino: Cheri, ich komme!: Die Erfindung der Lust - Pour le plaisir": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Kinderwagenkino: Couscous und Geheimnisse - La petite cuisine de Mehdi: Spices and Lies": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -8417,6 +8662,21 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Kurzfilmtag (OmenglU): flip #001 Berlin Indie Animation Serie - Unabhängige Animationen aus aller Welt; m. Einführung u. Gästen": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Kurzfilmtag: Weihnachten auf dünnem Eis": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Kurzwerke Showcase": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Kurzwerke Showcase; m. Gast": {
     "poster_url": null,
     "rating": null,
@@ -8711,6 +8971,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Lebewohl, meine Konkubine": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/uVLFolQ93rolf16Z3IihPGagBOv.jpg",
+    "rating": 8.1,
+    "tmdb_id": 10997
+  },
   "Lebewohl, meine Konkubine - Ba wang bie ji": {
     "poster_url": "https://image.tmdb.org/t/p/w185/uVLFolQ93rolf16Z3IihPGagBOv.jpg",
     "rating": 8.1,
@@ -8971,6 +9236,11 @@
     "rating": 5.8,
     "tmdb_id": 585353
   },
+  "Los geht's Maxi: Wir erleben Kino mit allen Sinnen": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Los geht's Maxi: Wir hören im Kino genau hin": {
     "poster_url": null,
     "rating": null,
@@ -9140,6 +9410,21 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Magical History Tour: Der Mieter (1926) - The Lodger: A Story of the London Fog (EngZt); m. Live-Musikbegleitung": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Magical History Tour: Die Klage der Kaiserin": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Magical History Tour: Die Regenschirme von Cherbourg - Les parapluies de Cherbourg": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Magical History Tour: Die Spielregel - La regle du jeu": {
     "poster_url": null,
     "rating": null,
@@ -9201,6 +9486,11 @@
     "tmdb_id": null
   },
   "Magical History Tour: Prater": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Magical History Tour: Rendezvous nach Ladenschluss - The Shop Around the Corner": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -9413,6 +9703,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Meet Me in St. Louis": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/cQnHGXLqo33oVnL6bzQ8osHOBVU.jpg",
+    "rating": 7.0,
+    "tmdb_id": 909
   },
   "Meeting the Buddha": {
     "poster_url": "https://image.tmdb.org/t/p/w185/qvFWfr5Pk20zOrEpCOqstIumW8K.jpg",
@@ -9694,6 +9989,11 @@
     "rating": 9.0,
     "tmdb_id": 1510306
   },
+  "Mit einem Tiger schlafen": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/6BQknd5CgjGoNNNLycs9hzBXBmd.jpg",
+    "rating": 5.7,
+    "tmdb_id": 990169
+  },
   "Mit leiser Stimme - A voix basse: In a Whisper": {
     "poster_url": "https://image.tmdb.org/t/p/w185/puKBqZ2l67BAMw10I41GEdBpYQM.jpg",
     "rating": 6.9,
@@ -9750,6 +10050,11 @@
     "tmdb_id": null
   },
   "MonGay: Club Kid": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "MonGay: Coward (2026)": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -9849,6 +10154,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Mondo Video V: Holiday Special": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Monobloc": {
     "poster_url": "https://image.tmdb.org/t/p/w185/slLjOjuPAExATxNxLc1sGFwprBj.jpg",
     "rating": 5.4,
@@ -9924,6 +10234,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Morgen, Findus, wird's was geben": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/ruyLGF25K9EFq3hahhZYYj2g3te.jpg",
+    "rating": 6.3,
+    "tmdb_id": 39702
+  },
   "Morichales": {
     "poster_url": "https://image.tmdb.org/t/p/w185/oVLNRCjy5TyT1waZ2ofrJK5P4kA.jpg",
     "rating": 6.0,
@@ -9958,6 +10273,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Mossane": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/ro8fLTvaLk2pBKIueA36ZtpeKeF.jpg",
+    "rating": 6.8,
+    "tmdb_id": 258107
   },
   "Mossane (OmU); m. Einführung": {
     "poster_url": null,
@@ -10128,6 +10448,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/ktayJKqGW7xvEPCsIWnQR2UtNv0.jpg",
     "rating": 5.7,
     "tmdb_id": 11514
+  },
+  "Nachrichten aus dem Dorf: Letter From My Village - Kaddu Beykat": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Nachtschatten (1971)": {
     "poster_url": null,
@@ -10467,6 +10792,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Nur geträumt": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+    "rating": 7.2,
+    "tmdb_id": 1404684
+  },
   "Nur geträumt - Juste une illusion": {
     "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
     "rating": 7.2,
@@ -10496,6 +10826,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "O som ao redor - Neighbouring Sounds": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/1kdTL3IvaTg3PqeRqYmE3Q1ESb4.jpg",
+    "rating": 7.1,
+    "tmdb_id": 97989
   },
   "OM - Chapter 1: Udhiram - The Blood Wood": {
     "poster_url": "https://image.tmdb.org/t/p/w185/vFnFLqXjf7RQfkNxrrys43BZKxJ.jpg",
@@ -10661,6 +10996,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/aC7SrKgLsdrVwugPuVIuZogUW3w.jpg",
     "rating": 6.0,
     "tmdb_id": 1284046
+  },
+  "Open Screen - Ein kurzes Jahr": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Open Screening": {
     "poster_url": null,
@@ -10981,6 +11321,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Pettersson und Findus: Das schönste Weihnachten überhaupt": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/uRd9oTEp1HHl4GQAVkFMmqLwOXN.jpg",
+    "rating": 5.3,
+    "tmdb_id": 423516
+  },
   "Pettersson und Findus: Findus zieht um": {
     "poster_url": "https://image.tmdb.org/t/p/w185/8pXr7yT18nfOg2qkNM06RvdOBij.jpg",
     "rating": 5.0,
@@ -11070,6 +11415,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/ytUMwwEVamxxIa6IvhdZbfG2okg.jpg",
     "rating": null,
     "tmdb_id": 1499783
+  },
+  "Plötzlich Santa": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/bakKMKHmKuo00xmRrCW3RdMP3AN.jpg",
+    "rating": 5.7,
+    "tmdb_id": 422791
   },
   "Po zakonu - Sühne (1926) (OmU); m. Live-Musikbegleitung": {
     "poster_url": null,
@@ -11438,6 +11788,11 @@
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
+  },
+  "Porte bagage": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/8jgZPGVDy2kXueESVdcTB4Sj54q.jpg",
+    "rating": 5.0,
+    "tmdb_id": 1498556
   },
   "Porträt einer jungen Frau in Flammen - Portrait de la jeune fille en feu": {
     "poster_url": "https://image.tmdb.org/t/p/w185/cIH0olQrBg5yntTAl6vOvY0t3ep.jpg",
@@ -11848,6 +12203,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Preview: Angry Birds 3: Der Film": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Preview: Arnie & Barney - Retten das Wasser": {
     "poster_url": null,
     "rating": null,
@@ -11889,6 +12249,11 @@
     "tmdb_id": null
   },
   "Preview: Clayface": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Preview: Coward (2026)": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -12258,6 +12623,11 @@
     "tmdb_id": null
   },
   "Preview: Von Scham und Geld": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Preview: We Are All Strangers - Wo men bu shi mo sheng ren": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -12731,6 +13101,11 @@
     "rating": null,
     "tmdb_id": 1666864
   },
+  "Remando al viento - Rowing with the Wind": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/xt6jXsCLlgQO88BYraK2NelCyAj.jpg",
+    "rating": 5.8,
+    "tmdb_id": 80047
+  },
   "Rendezvous nach Ladenschluss": {
     "poster_url": "https://image.tmdb.org/t/p/w185/koCzsOc7n27dbKNRRcnKZdKKgR4.jpg",
     "rating": 8.1,
@@ -12769,6 +13144,11 @@
   "Rhythmus im Blut - There's No Business Like Show Business": {
     "poster_url": "https://image.tmdb.org/t/p/w185/tNJVPGVfl7IsMZSX74cTJnUnl2x.jpg",
     "rating": 6.1
+  },
+  "Rico, Oskar und die Tieferschatten": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/2rWB2lSjylGOWfRJVOWgERi4UdI.jpg",
+    "rating": 6.4,
+    "tmdb_id": 274415
   },
   "Rien que les heures (OmU); m. Live-Musikbegleitung": {
     "poster_url": null,
@@ -13543,6 +13923,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "So ist das Leben - Die Filmemacher Hans-Georg Ullrich und Detlef Gumm": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "So klingt das Leben": {
     "poster_url": "https://image.tmdb.org/t/p/w185/oryWZcq1UDfWcQlhxfB57qEqUq4.jpg",
     "rating": 7.4,
@@ -13582,6 +13967,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/eMFxQ8vYewmIWFfJdbovhV2B58o.jpg",
     "rating": 5.7,
     "tmdb_id": 10221
+  },
+  "Sometimes Happy, Sometimes Sad: In guten wie in schweren Tagen - Kabhi Khushi Kabhie Gham": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Sommer auf Asphalt": {
     "poster_url": "https://image.tmdb.org/t/p/w185/A47wCptAf4GRsDNaQ6Sf8CNu0Ug.jpg",
@@ -14039,6 +14429,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Stummfilm um Mitternacht: Der Wind (1927) - The Wind; m. Live-Musikbegleitung": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Stummfilm um Mitternacht: Eine Seite des Wahnsinns: A Page Of Madness - Kurutta ippeiji (OmenglU); m. Live-Musikbegleitung": {
     "poster_url": null,
     "rating": null,
@@ -14093,6 +14488,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/ckhhP3pT6xh0fhyO65lseavVNAq.jpg",
     "rating": 1.0,
     "tmdb_id": 1318711
+  },
+  "Sukkubus": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/cJ1O7AJ41GnPLKM4HiGXCIEh2yn.jpg",
+    "rating": null,
+    "tmdb_id": 1387411
   },
   "Sunny Dancer": {
     "poster_url": "https://image.tmdb.org/t/p/w185/AdjlZuN1N3RpX1ggZNMz6oVcwN4.jpg",
@@ -14294,6 +14694,11 @@
     "rating": 7.1,
     "tmdb_id": 508
   },
+  "Tatsächlich... Liebe - Love Actually": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/otWR0kEEMfnBz9C0eXtG7C3R8sv.jpg",
+    "rating": 7.1,
+    "tmdb_id": 508
+  },
   "Taxi Driver (1975)": {
     "poster_url": null,
     "rating": null,
@@ -14479,6 +14884,11 @@
     "rating": 8.5,
     "tmdb_id": 155
   },
+  "The Day my God Died": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/4O8GjicSADkjQ01pVnddVa8a06V.jpg",
+    "rating": 8.3,
+    "tmdb_id": 575015
+  },
   "The Death of Robin Hood": {
     "poster_url": "https://image.tmdb.org/t/p/w185/dpcDnatuJlRUldshZkZoqdJDijg.jpg",
     "rating": 6.4,
@@ -14567,6 +14977,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/5tNr1CySiYQICRsQbWWSSsDiKjn.jpg",
     "rating": 6.8,
     "tmdb_id": 891584
+  },
+  "The Holdovers": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/i0uysMjOyxRGS2jwI7781NeOc57.jpg",
+    "rating": 7.7,
+    "tmdb_id": 840430
   },
   "The Invisible Frame / Cycling the Frame": {
     "poster_url": null,
@@ -14968,6 +15383,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Tokyo Godfathers": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/uNLYIhmiU1TfyWrZcd2zSbU16ZH.jpg",
+    "rating": 7.9,
+    "tmdb_id": 13398
+  },
   "Tokyo boshoku - Tokio in der Dämmerung (OmenglU); m. Einführung": {
     "poster_url": "https://image.tmdb.org/t/p/w185/rjF4RNngIRkhDZ0cYYgwSaOGle6.jpg",
     "rating": 7.7,
@@ -15218,6 +15638,11 @@
     "rating": null,
     "tmdb_id": 684030
   },
+  "Un sogno italiano": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/7hjasPkxfhQYNPTWqUb0hCMh8aX.jpg",
+    "rating": 6.9,
+    "tmdb_id": 647579
+  },
   "Und es war Sommer - Dieter Thomas Kuhn & Band": {
     "poster_url": "https://image.tmdb.org/t/p/w185/4wHM8QiVbxNmmGkP38FYtHAG21G.jpg",
     "rating": null,
@@ -15258,6 +15683,11 @@
     "rating": 4.2,
     "tmdb_id": 94903
   },
+  "Unless We Dance - Queeres Kurzfilmprogramm": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Unmadham": {
     "poster_url": "https://image.tmdb.org/t/p/w185/6AIMHBUY6PCHVYASWZ0GcTA9Kph.jpg",
     "rating": null
@@ -15273,6 +15703,11 @@
     "tmdb_id": 1685339
   },
   "Unsere Eomeoni (OmU); m. Gast": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Unsere Erde II": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -15471,6 +15906,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/o7hhQJVAWPbgC3pVHufepqislH.jpg",
     "rating": 7.0,
     "tmdb_id": 191294
+  },
+  "Videoart at Midnight #165: Peter Wächter": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Videoart at Midnight# 162: Nica Radic": {
     "poster_url": null,
@@ -15742,6 +16182,11 @@
     "rating": 7.4,
     "tmdb_id": 560716
   },
+  "Weiße Weihnachten": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/1UbbRkXtZdvaPRx40Sem8DDeZhV.jpg",
+    "rating": 7.2,
+    "tmdb_id": 13368
+  },
   "Welcome to Dolly's House": {
     "poster_url": "https://image.tmdb.org/t/p/w185/oOhiBetuT5iX2nWdhBlgX5JpIKm.jpg",
     "rating": null,
@@ -15952,6 +16397,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Willkommen in den Bergen - Un mondo a parte": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/agfiD2sfBsEbpVTMBxzTtuEUACz.jpg",
+    "rating": 6.5,
+    "tmdb_id": 1109306
+  },
   "Winnetou - Der Schatz im Silbersee": {
     "poster_url": "https://image.tmdb.org/t/p/w185/vvK9KaiZ9ZKdbjefN3KaUtKuLB3.jpg",
     "rating": 7.1,
@@ -15981,6 +16431,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/l6t0v2cHieqz74PZFkmw2cxOHg8.jpg",
     "rating": 8.0,
     "tmdb_id": 291488
+  },
+  "Wir Kinder aus Bullerbü (1986)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Wir, das Orchester - Nous, lorchestre de Paris": {
     "poster_url": "https://image.tmdb.org/t/p/w185/ywN3F6aSLcmGnlXOK0Yb94ffg7x.jpg",
@@ -16287,6 +16742,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Zurück in die Zukunft": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/i9cmMivQ8cgTYUjfrzznsFJ0GYg.jpg",
+    "rating": 8.3,
+    "tmdb_id": 105
+  },
   "Zurück in die Zukunft III": {
     "poster_url": "https://image.tmdb.org/t/p/w185/9VCSpNGyHBwwZRFF8zwgzcoA7tC.jpg",
     "rating": 7.5,
@@ -16316,6 +16776,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/ou7i8HuxEdMGqTDh90nUCFaVO7I.jpg",
     "rating": 7.5,
     "tmdb_id": 6916
+  },
+  "Zwischen den Welten (2026)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
   },
   "Zwischen den Welten (2026) - Hijamat": {
     "poster_url": null,
