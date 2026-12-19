@@ -702,6 +702,11 @@
     "rating": 7.1,
     "tmdb_id": 635
   },
+  "Angry Birds 3 - Der Film": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+    "rating": null,
+    "tmdb_id": 1300926
+  },
   "Angry Birds 3: Der Film": {
     "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
     "rating": null,
