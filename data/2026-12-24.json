@@ -1,0 +1,4107 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T13:12:27",
+  "screenings": [
+    {
+      "cinema": "Acud-Kino",
+      "address": "Veteranenstr. 21, 10119 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_177.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Acud-Kino",
+      "address": "Veteranenstr. 21, 10119 Berlin",
+      "film": "Weihnachten im Zaubereulenwald",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/weihnachten-im-zaubereulenwald-f158460908_177.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/6V7HbJqP6zFRT9bDmuOU75SR8op.jpg",
+      "rating": 7.4,
+      "tmdb_id": 560716
+    },
+    {
+      "cinema": "Adria",
+      "address": "Schloßstr. 48, 12165 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_100.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Adria",
+      "address": "Schloßstr. 48, 12165 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_100.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_143.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Astra Filmpalast",
+      "address": "Sterndamm 69, 12487 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_143.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Lügen über meine Mutter",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/luegen-ueber-meine-mutter-f173063010_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/l4RAxjlWLINq5Gs94Um7oN0Jt5S.jpg",
+      "rating": null,
+      "tmdb_id": 1452237
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Nur geträumt - Juste une illusion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_43655195_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Drei Kameradinnen (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "12:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/drei-kameradinnen-2026-f173203784_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Clayface",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:55"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/clayface-f172824284_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/kR6wiFCMocHQwmrdW2sNNF8gDNA.jpg",
+      "rating": 7.5,
+      "tmdb_id": 1400940
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Zwischen den Welten (2026) - Hijamat",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "22:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_43655195_OmenglU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Nightmare Before Christmas (1993)",
+      "format_tags": [],
+      "times": [
+        "14:55"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nightmare-before-christmas-1993-f27873_43655195.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Digger (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/digger-2026-f172823847_43655195_OmU.html"
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "The Only Living Pickpocket in New York",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-only-living-pickpocket-in-new-york-f171844484_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rTcZdmReszWMhV6ON7SE5D3gC1c.jpg",
+      "rating": 7.4,
+      "tmdb_id": 1458099
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Unholy Night",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "22:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/unholy-night-f173153252_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ciistWOpV69FicybWfmN36xyIUF.jpg",
+      "rating": 6.3,
+      "tmdb_id": 1629109
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Behemoth! Stücke eines Lebens",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/behemoth-stuecke-eines-lebens-f173185992_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
+      "rating": 6.4,
+      "tmdb_id": 1452168
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "16:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_43655195.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "b-ware!Ladenkino",
+      "address": "Gärtnerstr. 19, 10245 Berlin",
+      "film": "Gremlins - Kleine Monster",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/gremlins-kleine-monster-f1169989_43655195_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rcoBrkVnqJ4Fs3kUHc2Z9ZZuYSc.jpg",
+      "rating": 7.1,
+      "tmdb_id": 927
+    },
+    {
+      "cinema": "Central Hackescher Markt",
+      "address": "Rosenthaler Str. 39, 10178 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_295_OmU.html"
+    },
+    {
+      "cinema": "Central Hackescher Markt",
+      "address": "Rosenthaler Str. 39, 10178 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_295_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "Central Hackescher Markt",
+      "address": "Rosenthaler Str. 39, 10178 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_295_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "Central Hackescher Markt",
+      "address": "Rosenthaler Str. 39, 10178 Berlin",
+      "film": "Der frechste Troll der Welt",
+      "format_tags": [],
+      "times": [
+        "16:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-frechste-troll-der-welt-f172695019_295.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ekLXuy7NQlycaovAD1Z7iMn0BbX.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1583409
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "10:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "12:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2263266.html"
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "13:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "format_tags": [],
+      "times": [
+        "10:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/festtagsspass-mit-peppa-das-kinoerlebnis-f173336076_2263266.html"
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_2263266.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "CineMotion Hohenschönhausen",
+      "address": "Wartenberger Str. 174, 13051 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_2263266.html"
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_107.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "13:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_107.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "D-Box",
+        "OV"
+      ],
+      "times": [
+        "16:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_107_OV_D-Box.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_107_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "D-Box"
+      ],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_107_D-Box.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Der Regenbogenfisch",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-regenbogenfisch-f173192602_107.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gjrX5FooRmMT3BXd3woiO67qp6p.jpg",
+      "rating": null,
+      "tmdb_id": 1625344
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "17:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_107_OV.html"
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_107.html"
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_107.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_107.html"
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [
+        "Atmos"
+      ],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_107_Atmos.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_107.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Rafadan Tayfa 6: Gordion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/rafadan-tayfa-6-gordion-f171497698_107_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
+      "rating": null,
+      "tmdb_id": 1234054
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Athimanoharam",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/athimanoharam-f173860418_107_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "rating": null,
+      "tmdb_id": 1504729
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "King (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/king-2026-f173834831_107_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/w1W5LRbyL7IJ4HEi8FnYBdYLJct.jpg",
+      "rating": 9.0,
+      "tmdb_id": 1785157
+    },
+    {
+      "cinema": "Cineplex Alhambra",
+      "address": "Seestr. 94, 13353 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [
+        "Atmos",
+        "D-Box"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_107_Atmos, D-Box.html"
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_5414089.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_5414089.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_5414089_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "17:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_5414089.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_5414089.html"
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_5414089.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "2 Aile Arasinda - Between 2 Families",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/2-aile-arasinda-between-2-families-f173574256_5414089_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "rating": 6.8,
+      "tmdb_id": 1301248
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_5414089_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_5414089_OV.html"
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_5414089.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_5414089.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_5414089.html"
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Rafadan Tayfa 6: Gordion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/rafadan-tayfa-6-gordion-f171497698_5414089_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rxmeK2viKGiLWachtO6tJ89hP08.jpg",
+      "rating": null,
+      "tmdb_id": 1234054
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "King (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/king-2026-f173834831_5414089_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/w1W5LRbyL7IJ4HEi8FnYBdYLJct.jpg",
+      "rating": 9.0,
+      "tmdb_id": 1785157
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Athimanoharam",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/athimanoharam-f173860418_5414089_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "rating": null,
+      "tmdb_id": 1504729
+    },
+    {
+      "cinema": "Cineplex Neukölln Arcaden",
+      "address": "Karl-Marx-Str. 66, 12043 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_5414089_OV.html"
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_336.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_336.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_336.html"
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_336.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_336_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_336.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Cineplex Spandau",
+      "address": "Havelstr. 20, 13597 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_336.html"
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_222.html"
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_222.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_222.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "16:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_222_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "20:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_222_OV.html"
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "10:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_222.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Cineplex Titania Palast",
+      "address": "Schloßstr. 5-6, 12163 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_222.html"
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "12:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_111_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "11:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_111.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "format_tags": [],
+      "times": [
+        "11:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/festtagsspass-mit-peppa-das-kinoerlebnis-f173336076_111.html"
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "11:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_111.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_111_OV.html"
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "13:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_111.html"
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_111_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Die Tribute von Panem: Sunrise on the Reaping",
+      "format_tags": [],
+      "times": [
+        "13:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_111.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": null,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D",
+        "OV"
+      ],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_111_OV_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_111.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "14:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_111.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Angry Birds 3: Der Film - The Angry Birds Movie III",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_111_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_111_OV.html"
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "13:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_111.html"
+    },
+    {
+      "cinema": "CineStar CUBIX Filmpalast Alexanderplatz",
+      "address": "Rathausstr. 1, 10178 Berlin",
+      "film": "Familienweihnachten",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/familienweihnachten-f173881159_111_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
+      "rating": null,
+      "tmdb_id": 1741037
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:55"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "10:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "13:35"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_701251_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "10:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "11:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_701251.html"
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Der perfekte Urlaub",
+      "format_tags": [],
+      "times": [
+        "13:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-perfekte-urlaub-f173194559_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/cNSQoDGWbnSVex9bkffBju1a8Lt.jpg",
+      "rating": null,
+      "tmdb_id": 1525072
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "11:05"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_701251.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "CineStar Hellersdorf",
+      "address": "Stendaler Str. 25, 12627 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "13:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_701251.html"
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "09:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "11:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "09:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "09:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2775966_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [
+        "IMAX"
+      ],
+      "times": [
+        "12:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2775966_IMAX.html"
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Die Tribute von Panem: Sunrise on the Reaping",
+      "format_tags": [],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": null,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "IMAX",
+        "OV"
+      ],
+      "times": [
+        "09:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2775966_OV_IMAX.html"
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "09:55"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2775966.html"
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "09:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_2775966.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "13:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_2775966.html"
+    },
+    {
+      "cinema": "CineStar Tegel",
+      "address": "Am Borsigturm 2, 13507 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_2775966_3D.html"
+    },
+    {
+      "cinema": "City Kino Wedding",
+      "address": "Im Centre Francais, Müllerstr. 74, 13349 Berlin",
+      "film": "Die Muppets-Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-muppets-weihnachtsgeschichte-f21498_317.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7dcMDkenpMV0FM4jOOoKNfftpHg.jpg",
+      "rating": 7.5,
+      "tmdb_id": 10437
+    },
+    {
+      "cinema": "City Kino Wedding",
+      "address": "Im Centre Francais, Müllerstr. 74, 13349 Berlin",
+      "film": "Comedie Francaise (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_317_OmU.html"
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "11:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_86.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_86.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "12:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_86.html"
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_86.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Die Tribute von Panem: Sunrise on the Reaping",
+      "format_tags": [],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_86.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": null,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_86.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Colosseum Filmtheater",
+      "address": "Schönhauser Allee 123, 10437 Berlin",
+      "film": "Royal Ballet and Opera in Cinemas: Der Nussknacker (2026)",
+      "format_tags": [],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/royal-ballet-and-opera-in-cinemas-der-nussknacker-2026-f172625479_86.html"
+    },
+    {
+      "cinema": "Cosima",
+      "address": "Sieglindestr. 10, 12159 Berlin",
+      "film": "Der Zauberer von Oz",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-zauberer-von-oz-f20187_95.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/687dPKnfjHV1k3j14TiivWGDV92.jpg",
+      "rating": 7.6,
+      "tmdb_id": 630
+    },
+    {
+      "cinema": "Cosima",
+      "address": "Sieglindestr. 10, 12159 Berlin",
+      "film": "Barbie (2023)",
+      "format_tags": [],
+      "times": [
+        "16:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/barbie-2023-f161482238_95.html"
+    },
+    {
+      "cinema": "Cosima",
+      "address": "Sieglindestr. 10, 12159 Berlin",
+      "film": "La La Land (2017)",
+      "format_tags": [],
+      "times": [
+        "19:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-la-land-2017-f132269640_95.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Lebewohl, meine Konkubine",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lebewohl-meine-konkubine-f29753_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/uVLFolQ93rolf16Z3IihPGagBOv.jpg",
+      "rating": 8.1,
+      "tmdb_id": 10997
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Nur geträumt - Juste une illusion",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "19:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Behemoth! Stücke eines Lebens",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/behemoth-stuecke-eines-lebens-f173185992_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
+      "rating": 6.4,
+      "tmdb_id": 1452168
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "The Only Living Pickpocket in New York",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-only-living-pickpocket-in-new-york-f171844484_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/rTcZdmReszWMhV6ON7SE5D3gC1c.jpg",
+      "rating": 7.4,
+      "tmdb_id": 1458099
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [],
+      "times": [
+        "15:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "No Good Men - Kabul Jan",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/no-good-men-f171844706_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/qAcBJ7bC5nTQOdHGr9O26MP3f2.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1241574
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Helene Weigel - Revolutionärin im Rampenlicht",
+      "format_tags": [],
+      "times": [
+        "13:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/helene-weigel-revolutionaerin-im-rampenlicht-f172445894_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/pZDiVunb0sPjzxqLcwViYgihPA.jpg",
+      "rating": null,
+      "tmdb_id": 1675935
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Vaterland (2026)",
+      "format_tags": [],
+      "times": [
+        "13:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/vaterland-2026-f172517063_139115802.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Comedie Francaise (2026)",
+      "format_tags": [],
+      "times": [
+        "13:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_139115802.html"
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Nur geträumt",
+      "format_tags": [],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "The Holdovers",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-holdovers-f165190399_139115802_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/i0uysMjOyxRGS2jwI7781NeOc57.jpg",
+      "rating": 7.7,
+      "tmdb_id": 840430
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "17:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_139115802.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Delphi LUX",
+      "address": "Kantstr. 10, 10623 Berlin",
+      "film": "Comedie Francaise (2026) - De la Comedie-Francaise",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_139115802_OmU.html"
+    },
+    {
+      "cinema": "Filmtheater am Friedrichshain",
+      "address": "Bötzowstr. 1-5, 10407 Berlin",
+      "film": "Heilige-Preview-Nacht",
+      "format_tags": [],
+      "times": [
+        "17:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/heilige-preview-nacht-f3900314_322.html"
+    },
+    {
+      "cinema": "fsk am Oranienplatz",
+      "address": "Segitzdamm 2, 10969 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_204_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "fsk am Oranienplatz",
+      "address": "Segitzdamm 2, 10969 Berlin",
+      "film": "Broken English (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/broken-english-2026-f173689749_204_OmU.html"
+    },
+    {
+      "cinema": "fsk am Oranienplatz",
+      "address": "Segitzdamm 2, 10969 Berlin",
+      "film": "We Are All Strangers - Wo men bu shi mo sheng ren",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "19:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/we-are-all-strangers-f171844536_204_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ipZXLn5CMiyAS1kJjRP94lqNNI2.jpg",
+      "rating": 6.0,
+      "tmdb_id": 884692
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "14:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_298.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_298.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_298_OmU.html"
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Wildwood (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wildwood-2026-f173286825_298_OmU.html"
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Zwischen den Welten (2026)",
+      "format_tags": [],
+      "times": [
+        "15:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_298.html"
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "La Bola Negra",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/la-bola-negra-f173287042_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 8.1,
+      "tmdb_id": 1422041
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Behemoth! Stücke eines Lebens",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/behemoth-stuecke-eines-lebens-f173185992_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
+      "rating": 6.4,
+      "tmdb_id": 1452168
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "I Play Rocky",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/i-play-rocky-f173022868_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/fViZxjUGsR6IQD77FP22PIMfk0R.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1286656
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "11:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_298.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Comedie Francaise (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_298_OmU.html"
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Iron Boy",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/iron-boy-f172813161_298.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 947493
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Iron Boy - Le Corset",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/iron-boy-f172813161_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 947493
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "Fjord (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "18:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/fjord-2026-f173446347_298_OmU.html"
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "We Are All Strangers - Wo men bu shi mo sheng ren",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/we-are-all-strangers-f171844536_298_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ipZXLn5CMiyAS1kJjRP94lqNNI2.jpg",
+      "rating": 6.0,
+      "tmdb_id": 884692
+    },
+    {
+      "cinema": "Hackesche Höfe Kino",
+      "address": "Rosenthaler Str. 40/41, 10178 Berlin",
+      "film": "The Phantom of the Opera (2026) - Le Fantome de L'Opera",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "21:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/the-phantom-of-the-opera-2026-f173515159_298_OmU.html"
+    },
+    {
+      "cinema": "Kammerspiele Kleinmachnow",
+      "address": "Karl-Marx-Str. 18, 14532 Kleinmachnow",
+      "film": "Pettersson und Findus: Das schönste Weihnachten überhaupt",
+      "format_tags": [],
+      "times": [
+        "14:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/pettersson-und-findus-das-schoenste-weihnachten-ueberhaupt-f131092035_137.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/uRd9oTEp1HHl4GQAVkFMmqLwOXN.jpg",
+      "rating": 5.3,
+      "tmdb_id": 423516
+    },
+    {
+      "cinema": "Kammerspiele Kleinmachnow",
+      "address": "Karl-Marx-Str. 18, 14532 Kleinmachnow",
+      "film": "Drei Haselnüsse für Aschenbrödel",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/drei-haselnuesse-fuer-aschenbroedel-f24247_137.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gGkFCd2Efk48sp9qWpQ77DiyZpE.jpg",
+      "rating": 7.5,
+      "tmdb_id": 8703
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "13:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "10:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_3685765_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_3685765_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "10:35"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "11:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "12:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_3685765_OmU.html"
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "10:35"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "13:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_3685765_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "format_tags": [],
+      "times": [
+        "10:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/festtagsspass-mit-peppa-das-kinoerlebnis-f173336076_3685765.html"
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "13:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_3685765.html"
+    },
+    {
+      "cinema": "Kino in der Kulturbrauerei",
+      "address": "Schönhauser Allee 36, 10435 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_3685765.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Kino Intimes",
+      "address": "Boxhagener Str. 107, 10245 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "13:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_55.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Kino Intimes",
+      "address": "Boxhagener Str. 107, 10245 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_55_OmU.html"
+    },
+    {
+      "cinema": "Kino Intimes",
+      "address": "Boxhagener Str. 107, 10245 Berlin",
+      "film": "Wildwood (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "19:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wildwood-2026-f173286825_55_OmU.html"
+    },
+    {
+      "cinema": "Kino Intimes",
+      "address": "Boxhagener Str. 107, 10245 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_55_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "Kino Intimes",
+      "address": "Boxhagener Str. 107, 10245 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_55.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Kino Intimes",
+      "address": "Boxhagener Str. 107, 10245 Berlin",
+      "film": "Shaun das Schaf: Spuk im Kürbisfeld",
+      "format_tags": [],
+      "times": [
+        "15:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/shaun-das-schaf-spuk-im-kuerbisfeld-f173102911_55.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/zBwpjYuxiSBTrRo0KBpK5Nl4Pda.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1477104
+    },
+    {
+      "cinema": "KLICK Kino",
+      "address": "Windscheidtstr. 19, 10627 Berlin",
+      "film": "Shaun das Schaf: Spuk im Kürbisfeld",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/shaun-das-schaf-spuk-im-kuerbisfeld-f173102911_119545456.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/zBwpjYuxiSBTrRo0KBpK5Nl4Pda.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1477104
+    },
+    {
+      "cinema": "KLICK Kino",
+      "address": "Windscheidtstr. 19, 10627 Berlin",
+      "film": "Hellzapoppin - In der Hölle ist der Teufel los",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/hellzapoppin-in-der-hoelle-ist-der-teufel-los-f21550_119545456.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/uEi5jqOSFeg3zPHdJ9RLxyvxC1W.jpg",
+      "rating": 7.3,
+      "tmdb_id": 19136
+    },
+    {
+      "cinema": "Moviemento",
+      "address": "Kottbusser Damm 22, 10967 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/you-can-see-everything-f173541516_151_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "Moviemento",
+      "address": "Kottbusser Damm 22, 10967 Berlin",
+      "film": "Shaun das Schaf: Spuk im Kürbisfeld",
+      "format_tags": [],
+      "times": [
+        "18:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/shaun-das-schaf-spuk-im-kuerbisfeld-f173102911_151.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/zBwpjYuxiSBTrRo0KBpK5Nl4Pda.jpg",
+      "rating": 6.6,
+      "tmdb_id": 1477104
+    },
+    {
+      "cinema": "Moviemento",
+      "address": "Kottbusser Damm 22, 10967 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "15:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_151.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Moviemento",
+      "address": "Kottbusser Damm 22, 10967 Berlin",
+      "film": "Weihnachtsfilmfestival: Kurzfilmprogramm (OmenglU); m. Gespräch",
+      "format_tags": [],
+      "times": [
+        "19:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kurzfilmprogramm-f30396_151_OmenglU.html"
+    },
+    {
+      "cinema": "Moviemento",
+      "address": "Kottbusser Damm 22, 10967 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_151_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Sputnik (Höfe am Südstern)",
+      "address": "Hasenheide 54, 10967 Berlin",
+      "film": "Der Festländer - The Incomer",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-festlaender-f173181713_68_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1554956
+    },
+    {
+      "cinema": "Sputnik (Höfe am Südstern)",
+      "address": "Hasenheide 54, 10967 Berlin",
+      "film": "No Good Men - Kabul Jan",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/no-good-men-f171844706_68_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/qAcBJ7bC5nTQOdHGr9O26MP3f2.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1241574
+    },
+    {
+      "cinema": "Sputnik (Höfe am Südstern)",
+      "address": "Hasenheide 54, 10967 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_68.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Sputnik (Höfe am Südstern)",
+      "address": "Hasenheide 54, 10967 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "15:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_68_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Sputnik (Höfe am Südstern)",
+      "address": "Hasenheide 54, 10967 Berlin",
+      "film": "Follies - Die Lust mit der Liebe",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/follies-die-lust-mit-der-liebe-f173192032_68_OmU.html"
+    },
+    {
+      "cinema": "Sputnik (Höfe am Südstern)",
+      "address": "Hasenheide 54, 10967 Berlin",
+      "film": "Comedie Francaise (2026)",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_68_OmU.html"
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_156.html"
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_156.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Wir, das Orchester - Nous, lorchestre de Paris",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wir-das-orchester-f173446101_156_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ywN3F6aSLcmGnlXOK0Yb94ffg7x.jpg",
+      "rating": 6.8,
+      "tmdb_id": 1459622
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_156.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Comedie Francaise (2026)",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_156.html"
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Drei Haselnüsse für Aschenbrödel",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/drei-haselnuesse-fuer-aschenbroedel-f24247_156.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gGkFCd2Efk48sp9qWpQ77DiyZpE.jpg",
+      "rating": 7.5,
+      "tmdb_id": 8703
+    },
+    {
+      "cinema": "Thalia Babelsberg",
+      "address": "Rudolf-Breitscheid-Str. 50, 14482 Potsdam",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_156.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "11:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "14:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_154_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_154.html"
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_154.html"
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_154_3D.html"
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel (2017)",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/augsburger-puppenkiste-als-der-weihnachtsmann-vom-himmel-fiel-2017-f139561411_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/cxtz0gn1Ax3p0zyUf3YFFramVy7.jpg",
+      "rating": 7.0,
+      "tmdb_id": 487142
+    },
+    {
+      "cinema": "Thalia Movie Magic",
+      "address": "Kaiser-Wilhelm-Str. 71, 12249 Berlin",
+      "film": "Tabaluga - Der Weihnachtsfilm: Tabaluga und Leo",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/tabaluga-der-weihnachtsfilm-tabaluga-und-leo-f54162113_154.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/qkTnrbOJu1o9cQ0bADhQ4tGHt7C.jpg",
+      "rating": 9.0,
+      "tmdb_id": 68030
+    },
+    {
+      "cinema": "Tilsiter-Lichtspiele",
+      "address": "Richard-Sorge-Str. 25a, 10249 Berlin",
+      "film": "Vaterland (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "18:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/vaterland-2026-f172517063_128_OmenglU.html"
+    },
+    {
+      "cinema": "Tilsiter-Lichtspiele",
+      "address": "Richard-Sorge-Str. 25a, 10249 Berlin",
+      "film": "No Good Men - Kabul Jan",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "17:35"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/no-good-men-f171844706_128_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/qAcBJ7bC5nTQOdHGr9O26MP3f2.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1241574
+    },
+    {
+      "cinema": "Tilsiter-Lichtspiele",
+      "address": "Richard-Sorge-Str. 25a, 10249 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "16:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_128.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Tilsiter-Lichtspiele",
+      "address": "Richard-Sorge-Str. 25a, 10249 Berlin",
+      "film": "Schöne Seelen",
+      "format_tags": [],
+      "times": [
+        "19:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/schoene-seelen-f172857935_128.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/yuac0zwcOJliKzY0E2g7tsjkBHL.jpg",
+      "rating": null,
+      "tmdb_id": 1677441
+    },
+    {
+      "cinema": "Tilsiter-Lichtspiele",
+      "address": "Richard-Sorge-Str. 25a, 10249 Berlin",
+      "film": "Wiener Blues - The Loneliest Man in Town",
+      "format_tags": [],
+      "times": [
+        "15:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wiener-blues-the-loneliest-man-in-town-f173185568_128.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/dm8HprLOd4uKCuik8gpXhpc8LwB.jpg",
+      "rating": 8.5,
+      "tmdb_id": 1426957
+    },
+    {
+      "cinema": "Tilsiter-Lichtspiele",
+      "address": "Richard-Sorge-Str. 25a, 10249 Berlin",
+      "film": "Wild Horse Nine",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wild-horse-nine-f173186110_128_OmU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/wBMhiwn8JpZ0oMox5OCGvEaCDwX.jpg",
+      "rating": 8.1,
+      "tmdb_id": 891621
+    },
+    {
+      "cinema": "Toni & Tonino",
+      "address": "Max-Steinke-Str. 43 / Antonplatz, 13086 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "14:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_334.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Toni & Tonino",
+      "address": "Max-Steinke-Str. 43 / Antonplatz, 13086 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "17:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_334.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Toni & Tonino",
+      "address": "Max-Steinke-Str. 43 / Antonplatz, 13086 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_334.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Toni & Tonino",
+      "address": "Max-Steinke-Str. 43 / Antonplatz, 13086 Berlin",
+      "film": "Der frechste Troll der Welt",
+      "format_tags": [],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-frechste-troll-der-welt-f172695019_334.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/ekLXuy7NQlycaovAD1Z7iMn0BbX.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1583409
+    },
+    {
+      "cinema": "Toni & Tonino",
+      "address": "Max-Steinke-Str. 43 / Antonplatz, 13086 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "17:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_334.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Toni & Tonino",
+      "address": "Max-Steinke-Str. 43 / Antonplatz, 13086 Berlin",
+      "film": "Comedie Francaise (2026)",
+      "format_tags": [],
+      "times": [
+        "20:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/comedie-francaise-2026-f173191992_334.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_147406361.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_147406361.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "10:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_147406361.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Nur geträumt",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/nur-getraeumt-f173502383_147406361.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+      "rating": 7.2,
+      "tmdb_id": 1404684
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "10:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_147406361_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "IMAX",
+        "OV"
+      ],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_147406361_OV_IMAX.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_147406361_3D.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "format_tags": [],
+      "times": [
+        "10:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/festtagsspass-mit-peppa-das-kinoerlebnis-f173336076_147406361.html"
+    },
+    {
+      "cinema": "UCI East Side Gallery",
+      "address": "Mildred-Harnack-Str. 13, 10243 Berlin",
+      "film": "King (2026)",
+      "format_tags": [
+        "OmenglU"
+      ],
+      "times": [
+        "13:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/king-2026-f173834831_147406361_OmenglU.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/w1W5LRbyL7IJ4HEi8FnYBdYLJct.jpg",
+      "rating": 9.0,
+      "tmdb_id": 1785157
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2776029.html"
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "12:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029.html"
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "12:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Die Tribute von Panem: Sunrise on the Reaping",
+      "format_tags": [],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": null,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2776029_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "12:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Der Regenbogenfisch",
+      "format_tags": [],
+      "times": [
+        "10:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-regenbogenfisch-f173192602_2776029.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gjrX5FooRmMT3BXd3woiO67qp6p.jpg",
+      "rating": null,
+      "tmdb_id": 1625344
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_2776029.html"
+    },
+    {
+      "cinema": "UCI Kinowelt am Eastgate",
+      "address": "Märkische Allee 176-178, 12679 Berlin",
+      "film": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "format_tags": [],
+      "times": [
+        "10:20"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/festtagsspass-mit-peppa-das-kinoerlebnis-f173336076_2776029.html"
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "12:25"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "12:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "14:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_700732.html"
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_700732.html"
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:50"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "3D, Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_700732_3D, Vision.html"
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Die Tribute von Panem: Sunrise on the Reaping",
+      "format_tags": [],
+      "times": [
+        "13:40"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": null,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_700732.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "10:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_700732.html"
+    },
+    {
+      "cinema": "UCI Luxe Gropius Passagen",
+      "address": "Johannisthaler Chaussee 295, 12351 Berlin",
+      "film": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/festtagsspass-mit-peppa-das-kinoerlebnis-f173336076_700732.html"
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Vision: Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2987758.html"
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2987758.html"
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "3D"
+      ],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2987758_3D.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_2987758_OV.html"
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Die Tribute von Panem: Sunrise on the Reaping",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/die-tribute-von-panem-sunrise-on-the-reaping-f172898747_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": null,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_2987758_OV.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "14:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_2987758.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "UCI Luxe Potsdam Center",
+      "address": "Babelsberger Str. 10, 14473 Potsdam",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "13:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_2987758.html"
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "10:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/ebenezer-eine-weihnachtsgeschichte-f173157339_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "15:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_60.html"
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Auf der Suche nach der Weihnachtswerkstatt",
+      "format_tags": [],
+      "times": [
+        "13:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/auf-der-suche-nach-der-weihnachtswerkstatt-f173336361_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xEySFZx9FLn58C6qhPXeIN1H1uG.jpg",
+      "rating": 7.0,
+      "tmdb_id": 1578318
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "15:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Tatsächlich... Liebe",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/tatsaechlich-liebe-f20779965_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/otWR0kEEMfnBz9C0eXtG7C3R8sv.jpg",
+      "rating": 7.1,
+      "tmdb_id": 508
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Drei Haselnüsse für Aschenbrödel",
+      "format_tags": [],
+      "times": [
+        "15:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/drei-haselnuesse-fuer-aschenbroedel-f24247_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gGkFCd2Efk48sp9qWpQ77DiyZpE.jpg",
+      "rating": 7.5,
+      "tmdb_id": 8703
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "12:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/kochschule-schwarz-f173063958_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
+    },
+    {
+      "cinema": "Union Filmtheater",
+      "address": "Bölschestr. 69, 12587 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "13:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_60.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Xenon",
+      "address": "Kolonnenstr. 5, 10827 Berlin",
+      "film": "Zwischen den Welten (2026) - Hijamat",
+      "format_tags": [
+        "OmU"
+      ],
+      "times": [
+        "16:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/zwischen-den-welten-2026-f173336126_98_OmU.html"
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Der Kater mit Hut",
+      "format_tags": [],
+      "times": [
+        "11:10"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/der-kater-mit-hut-f173064255_179.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "rating": 7.3,
+      "tmdb_id": 1117898
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "10:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/avengers-doomsday-f173385539_192.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Dune: Teil III",
+      "format_tags": [],
+      "times": [
+        "10:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_193.html"
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Meine Frau, unsere Schwiegertochter und ich",
+      "format_tags": [],
+      "times": [
+        "14:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/meine-frau-unsere-schwiegertochter-und-ich-f172339802_179.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
+      "rating": null,
+      "tmdb_id": 1400336
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "70mm: Dune: Teil III - Dune: Part Three",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "13:15"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/dune-teil-iii-f173064057_142_OV.html"
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Jumanji: Open World (2026)",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/jumanji-open-world-2026-f173417710_194.html"
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Asterix und das Königreich Nubien",
+      "format_tags": [],
+      "times": [
+        "10:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/asterix-und-das-koenigreich-nubien-f173417170_50.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+      "rating": 4.8,
+      "tmdb_id": 1084728
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Angry Birds 3: Der Film",
+      "format_tags": [],
+      "times": [
+        "10:30"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/angry-birds-3-der-film-f173602552_193.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
+      "rating": null,
+      "tmdb_id": 1300926
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Wie verhext",
+      "format_tags": [],
+      "times": [
+        "11:00"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/wie-verhext-f173185929_52.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
+      "rating": 6.0,
+      "tmdb_id": 1538497
+    },
+    {
+      "cinema": "Zoo Palast",
+      "address": "Hardenbergstr. 29a, 10623 Berlin",
+      "film": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
+      "format_tags": [],
+      "times": [
+        "13:45"
+      ],
+      "film_url": "http://kino.veranstaltungen-in-berlin.de/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir-f173097057_52.html",
+      "poster_url": "https://image.tmdb.org/t/p/w185/9N9i5QcWnaH3kmMMeXDDU1e0hmV.jpg",
+      "rating": null,
+      "tmdb_id": 1185542
+    }
+  ]
+}
