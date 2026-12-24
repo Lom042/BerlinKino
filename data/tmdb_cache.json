@@ -2550,6 +2550,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/iGUHa0gkvMmOm7t7rSHgvNKgywC.jpg",
     "rating": 6.9
   },
+  "Coward (2026)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Coward (2026) (OmU); m. Gast": {
     "poster_url": null,
     "rating": null,
@@ -2774,6 +2779,11 @@
     "tmdb_id": null
   },
   "Danton (1982) - L'affaire Danton": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Dao (2026)": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -3647,6 +3657,11 @@
     "tmdb_id": 415009
   },
   "Der alte deutsche Film: ...reitet für Deutschland": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Der alte deutsche Film: Auf Wiedersehen": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -5318,6 +5333,11 @@
     "tmdb_id": null
   },
   "Esther (2025)": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Eternity (2025)": {
     "poster_url": null,
     "rating": null,
     "tmdb_id": null
@@ -8577,6 +8597,16 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Kinderwagenkino: Was haben wir gelacht": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
+  "Kinderwagenkino: We Are All Strangers - Wo men bu shi mo sheng ren": {
+    "poster_url": null,
+    "rating": null,
+    "tmdb_id": null
+  },
   "Kinderwagenkino: Wild Horse Nine": {
     "poster_url": null,
     "rating": null,
@@ -11391,6 +11421,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "Pappa ante portas": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/vtJOj6mkZ8kKwDNjUgZmYwEforq.jpg",
+    "rating": 7.6,
+    "tmdb_id": 4695
+  },
   "Paprika (2006)": {
     "poster_url": "https://image.tmdb.org/t/p/w185/aD0uIqGX3xdmUF2Ol2nvhJsfL5C.jpg",
     "rating": 7.8,
@@ -14068,6 +14103,11 @@
     "poster_url": "https://image.tmdb.org/t/p/w185/7rmp0RaBOkNOjuXPaVG8fvYYfw6.jpg",
     "rating": null,
     "tmdb_id": 1733629
+  },
+  "Silvesterpunsch": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/zJ5U9jTOt9InrpTWKEtgkx156Vz.jpg",
+    "rating": 5.4,
+    "tmdb_id": 293979
   },
   "Sing-Along Version: Vaiana (2026)": {
     "poster_url": null,
