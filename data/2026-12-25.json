@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T13:11:57",
+  "generated_at": "2026-12-25T19:37:15",
   "screenings": [
     {
       "cinema": "Acud-Kino",
@@ -5988,10 +5988,6 @@
       "film": "Avengers: Doomsday",
       "format_tags": [],
       "times": [
-        "14:10",
-        "15:30",
-        "16:30",
-        "18:20",
         "20:15"
       ],
       "film_url": "",
@@ -6002,66 +5998,20 @@
     {
       "cinema": "CinemaxX Berlin",
       "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Avengers: Doomsday",
-      "format_tags": [
-        "OV"
-      ],
-      "times": [
-        "15:15",
-        "17:45",
-        "19:00"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
-      "rating": 8.0,
-      "tmdb_id": 1003596
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
       "film": "Dune: Part Three",
       "format_tags": [
         "OV"
       ],
       "times": [
-        "14:40"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
-      "rating": 5.5,
-      "tmdb_id": 1170608
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Dune: Part Three",
-      "format_tags": [],
-      "times": [
-        "16:15",
-        "16:40",
-        "16:45"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
-      "rating": 5.5,
-      "tmdb_id": 1170608
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Jumanji: Open World",
-      "format_tags": [
-        "OV"
-      ],
-      "times": [
-        "16:30",
-        "19:30",
+        "20:30",
+        "20:45",
+        "22:50",
         "23:00"
       ],
       "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/vUe0iqxOCxZ5SJmr5G7zaK3P36l.jpg",
-      "rating": 8.0,
-      "tmdb_id": 1260649
+      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1170608
     },
     {
       "cinema": "CinemaxX Berlin",
@@ -6069,10 +6019,6 @@
       "film": "Jumanji: Open World",
       "format_tags": [],
       "times": [
-        "17:20",
-        "17:30",
-        "19:50",
-        "20:00",
         "22:40"
       ],
       "film_url": "",
@@ -6083,17 +6029,17 @@
     {
       "cinema": "CinemaxX Berlin",
       "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Angry Birds 3 - Der Film",
+      "film": "Jumanji: Open World",
       "format_tags": [
         "OV"
       ],
       "times": [
-        "14:15"
+        "23:00"
       ],
       "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/gMKUsOu0cZNfkDb6h7boAyKqiUB.jpg",
-      "rating": null,
-      "tmdb_id": 1300926
+      "poster_url": "https://image.tmdb.org/t/p/w185/vUe0iqxOCxZ5SJmr5G7zaK3P36l.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1260649
     },
     {
       "cinema": "CinemaxX Berlin",
@@ -6101,7 +6047,6 @@
       "film": "Die Tribute Von Panem – Sunrise On The Reaping",
       "format_tags": [],
       "times": [
-        "17:00",
         "21:00",
         "22:50"
       ],
@@ -6113,85 +6058,17 @@
     {
       "cinema": "CinemaxX Berlin",
       "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "film": "You Can See Everything",
       "format_tags": [],
       "times": [
-        "14:10",
-        "14:30",
-        "16:00",
-        "19:00"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
-      "rating": 8.3,
-      "tmdb_id": 1567605
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "You Can See Everything",
-      "format_tags": [
-        "OmU"
-      ],
-      "times": [
-        "20:15"
+        "20:15",
+        "21:30",
+        "22:40"
       ],
       "film_url": "",
       "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
       "rating": 8.9,
       "tmdb_id": 1765072
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Meine Frau, Unsere Schwiegertochter Und Ich",
-      "format_tags": [],
-      "times": [
-        "16:15"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
-      "rating": 6.8,
-      "tmdb_id": 1400336
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Lieblingsmenschen - Die Aussergewöhnliche Freundschaft Von Agnes Und Amir",
-      "format_tags": [],
-      "times": [
-        "17:45"
-      ],
-      "film_url": ""
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "King",
-      "format_tags": [],
-      "times": [
-        "17:00",
-        "17:05",
-        "20:00",
-        "21:30"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "rating": 7.0,
-      "tmdb_id": 1145110
-    },
-    {
-      "cinema": "CinemaxX Berlin",
-      "address": "Potsdamer Straße 5, 10785 Berlin",
-      "film": "Violent Night - Eine Tödliche Bescherung",
-      "format_tags": [],
-      "times": [
-        "22:40"
-      ],
-      "film_url": "",
-      "poster_url": "https://image.tmdb.org/t/p/w185/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
-      "rating": 6.6,
-      "tmdb_id": 1078446
     }
   ]
 }
