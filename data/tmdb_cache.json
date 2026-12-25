@@ -8617,6 +8617,11 @@
     "rating": null,
     "tmdb_id": null
   },
+  "King": {
+    "poster_url": "https://image.tmdb.org/t/p/w185/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "rating": 7.0,
+    "tmdb_id": 1145110
+  },
   "King (2026)": {
     "poster_url": "https://image.tmdb.org/t/p/w185/w1W5LRbyL7IJ4HEi8FnYBdYLJct.jpg",
     "rating": 9.0,
