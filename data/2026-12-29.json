@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-28T15:43:37",
+  "generated_at": "2026-12-29T14:39:20",
   "screenings": [
     {
       "cinema": "Acud-Kino",
@@ -6749,6 +6749,146 @@
         "12:45"
       ],
       "film_url": "http://kino.veranstaltungen-in-berlin.de/bts-world-tour-arirang-in-jakarta-live-viewing-f173561959_192_OmenglU.html"
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [],
+      "times": [
+        "15:30",
+        "15:40",
+        "17:00",
+        "19:20",
+        "20:15"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Avengers: Doomsday",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "16:50",
+        "19:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1003596
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Dune: Part Three",
+      "format_tags": [],
+      "times": [
+        "16:45"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+      "rating": 5.5,
+      "tmdb_id": 1170608
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Jumanji: Open World",
+      "format_tags": [
+        "OV"
+      ],
+      "times": [
+        "16:00",
+        "16:30",
+        "19:10",
+        "23:00"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/vUe0iqxOCxZ5SJmr5G7zaK3P36l.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1260649
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Jumanji: Open World",
+      "format_tags": [],
+      "times": [
+        "16:15",
+        "17:00",
+        "19:45",
+        "20:00",
+        "22:50"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/vUe0iqxOCxZ5SJmr5G7zaK3P36l.jpg",
+      "rating": 8.0,
+      "tmdb_id": 1260649
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Die Tribute Von Panem – Sunrise On The Reaping",
+      "format_tags": [],
+      "times": [
+        "17:00",
+        "20:40",
+        "22:10"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/eyxBOW9HSTbhT7s5V17SJKVegvC.jpg",
+      "rating": 7.8,
+      "tmdb_id": 1300968
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Ebenezer - Eine Weihnachtsgeschichte",
+      "format_tags": [],
+      "times": [
+        "16:10",
+        "19:15"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+      "rating": 8.3,
+      "tmdb_id": 1567605
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "You Can See Everything",
+      "format_tags": [],
+      "times": [
+        "17:00",
+        "19:50",
+        "20:30",
+        "21:30"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg",
+      "rating": 8.9,
+      "tmdb_id": 1765072
+    },
+    {
+      "cinema": "CinemaxX Berlin",
+      "address": "Potsdamer Straße 5, 10785 Berlin",
+      "film": "Kochschule Schwarz",
+      "format_tags": [],
+      "times": [
+        "16:30",
+        "19:20"
+      ],
+      "film_url": "",
+      "poster_url": "https://image.tmdb.org/t/p/w185/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+      "rating": null,
+      "tmdb_id": 1470039
     }
   ]
 }
